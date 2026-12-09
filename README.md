@@ -65,4 +65,4 @@ Matches the MetaLink Vision brand from https://metalink.vision:
 - Fonts: Poppins (headings), Inter (body)
 - Colours: dark teal `#00383F` / `#063F46`, cyan accent `#2AC8D2`, call-to-action red-orange `#C2412C`, muted text `#4B6C71`, mint `#E4F5F7`, border `#D6E6E8` (all in `resources/css/app.css`)
 - Layout follows the Figma blog page; responsive for laptop (1512px) and mobile (402px)
-- Covers are dark-teal gradient placeholders; swap them for images in `resources/views/partials/cover.blade.php`
+- Cover images: original animated SVG illustrations in `public/images/blog/` (made for this project, free to use). To use your own image or GIF, put it in `public/images/blog/` and change that post's `'image'` path in `app/Data/Posts.php`. Posts without an image fall back to a teal gradient.

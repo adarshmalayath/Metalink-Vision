@@ -36,7 +36,7 @@
 
     {{-- Cover --}}
     <div class="mx-auto -mt-0 max-w-[1352px] px-6 pt-8 lg:-mt-12 lg:px-20 lg:pt-0">
-        @include('partials.cover', ['post' => $post, 'size' => 'hero', 'class' => 'h-56 rounded-2xl sm:h-80 lg:h-[460px]'])
+        @include('partials.cover', ['post' => $post, 'size' => 'hero', 'class' => 'aspect-[16/9] rounded-2xl lg:aspect-[2/1]'])
     </div>
 
     {{-- Body with table of contents --}}

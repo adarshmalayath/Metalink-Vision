@@ -4,6 +4,7 @@ namespace App\Data;
 
 /**
  * Static blog content. There is no database: every post lives in this array.
+ * Cover images live in public/images/blog; set 'image' to swap one (any jpg/png/webp/gif/svg).
  * The featured post's full body is a Blade partial in resources/views/blog/content.
  */
 class Posts
@@ -21,6 +22,7 @@ class Posts
         return [
             [
                 'slug' => 'ai-sales-crm',
+                'image' => 'images/blog/ai-sales-crm.svg',
                 'featured' => true,
                 'category' => 'ai-automation',
                 'title' => 'AI Sales CRM: How Artificial Intelligence Is Transforming B2B Sales and Customer Relationships',
@@ -45,6 +47,7 @@ class Posts
             ],
             [
                 'slug' => 'ai-lead-scoring-small-sales-teams',
+                'image' => 'images/blog/ai-lead-scoring.svg',
                 'category' => 'sales',
                 'title' => 'How AI lead scoring helps small sales teams win bigger deals',
                 'excerpt' => 'Let AI rank your pipeline, so reps spend their time on the leads most likely to close.',
@@ -57,6 +60,7 @@ class Posts
             ],
             [
                 'slug' => 'follow-up-automations-uk-smes',
+                'image' => 'images/blog/follow-up-automations.svg',
                 'category' => 'ai-automation',
                 'title' => '5 follow-up automations every UK SME should switch on today',
                 'excerpt' => 'Simple WhatsApp, email and SMS sequences that stop warm leads going cold.',
@@ -69,6 +73,7 @@ class Posts
             ],
             [
                 'slug' => 'leeds-logistics-pipeline-growth',
+                'image' => 'images/blog/logistics-growth.svg',
                 'category' => 'customer-stories',
                 'title' => 'How a Leeds logistics firm grew pipeline 38% in one quarter',
                 'excerpt' => 'Brightway Freight swapped spreadsheets for MetaLink Vision and gave every rep an AI assistant.',
@@ -81,6 +86,7 @@ class Posts
             ],
             [
                 'slug' => 'omnichannel-one-inbox',
+                'image' => 'images/blog/omnichannel-inbox.svg',
                 'category' => 'marketing',
                 'title' => 'Omnichannel without the chaos: one inbox for every lead',
                 'excerpt' => 'Bring WhatsApp, email, SMS and web forms into one timeline your whole team can see.',
@@ -93,6 +99,7 @@ class Posts
             ],
             [
                 'slug' => 'ai-meeting-notes-update-crm',
+                'image' => 'images/blog/ai-meeting-notes.svg',
                 'category' => 'product-updates',
                 'title' => 'New in MetaLink Vision: AI meeting notes that update your CRM for you',
                 'excerpt' => 'Record, summarise and log calls automatically, with next steps sent straight to the deal.',
@@ -105,6 +112,7 @@ class Posts
             ],
             [
                 'slug' => 'forecasting-finance-trusts',
+                'image' => 'images/blog/sales-forecast.svg',
                 'category' => 'sales',
                 'title' => 'Forecasting that finance trusts: a guide for founders',
                 'excerpt' => 'Turn messy pipeline data into a forecast your board can actually plan around.',
