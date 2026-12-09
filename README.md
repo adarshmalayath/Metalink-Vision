@@ -59,7 +59,10 @@ No database setup is needed: sessions and cache use files (see `.env.example`).
 
 ## Design
 
-- Fonts: Space Grotesk (headings), Inter (body)
-- Colours: dark teal `#0f6b66`, teal gradient `#36ab9f → #1a746e`, ink `#0b2b2b`, muted `#5b6b69`, mint `#e6f3f1`, border `#dee8e6`
-- Breakpoints: designed for laptop (1512px) and mobile (402px); tablet falls back to a 2-column grid
-- Covers are teal gradient placeholders; swap them for images in `resources/views/partials/cover.blade.php`
+Matches the MetaLink Vision brand from https://metalink.vision:
+
+- Logo: `public/images/metalink-vision-logo.webp` (favicon: `public/favicon.png`)
+- Fonts: Poppins (headings), Inter (body)
+- Colours: dark teal `#00383F` / `#063F46`, cyan accent `#2AC8D2`, call-to-action red-orange `#C2412C`, muted text `#4B6C71`, mint `#E4F5F7`, border `#D6E6E8` (all in `resources/css/app.css`)
+- Layout follows the Figma blog page; responsive for laptop (1512px) and mobile (402px)
+- Covers are dark-teal gradient placeholders; swap them for images in `resources/views/partials/cover.blade.php`

@@ -7,43 +7,43 @@
 
 @section('content')
     {{-- Post header --}}
-    <section class="bg-hero-glow">
-        <div class="mx-auto max-w-[1352px] px-6 pb-10 pt-8 lg:px-20 lg:pb-14 lg:pt-14"><div class="max-w-[980px]">
-            <nav class="flex items-center gap-2 text-[13px] text-muted" aria-label="Breadcrumb">
-                <a href="{{ route('blog.index') }}" class="hover:text-brand">Blog</a>
+    <section class="bg-hero-dark text-white">
+        <div class="mx-auto max-w-[1352px] px-6 pb-10 pt-8 lg:px-20 lg:pb-24 lg:pt-14"><div class="max-w-[980px]">
+            <nav class="flex items-center gap-2 text-[13px] text-white/70" aria-label="Breadcrumb">
+                <a href="{{ route('blog.index') }}" class="hover:text-accent">Blog</a>
                 <span>/</span>
-                <a href="{{ route('blog.index', ['category' => $post['category']]) }}" class="hover:text-brand">{{ $categories[$post['category']] }}</a>
+                <a href="{{ route('blog.index', ['category' => $post['category']]) }}" class="hover:text-accent">{{ $categories[$post['category']] }}</a>
             </nav>
             <div class="mt-6 flex flex-wrap items-center gap-3">
                 @include('partials.tag', ['label' => $categories[$post['category']]])
-                <span class="text-[13px] text-muted">{{ $post['read_time'] }} min read</span>
+                <span class="text-[13px] text-white/70">{{ $post['read_time'] }} min read</span>
             </div>
             <h1 class="mt-4 font-display text-[32px] font-bold leading-[1.1] lg:text-[54px]">{{ $post['title'] }}</h1>
-            <p class="mt-5 max-w-[820px] text-base leading-relaxed text-muted lg:text-lg">{{ $post['excerpt'] }}</p>
-            <div class="mt-8 flex flex-col gap-5 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
+            <p class="mt-5 max-w-[820px] text-base leading-relaxed text-white/80 lg:text-lg">{{ $post['excerpt'] }}</p>
+            <div class="mt-8 flex flex-col gap-5 border-t border-white/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
                 <div class="flex items-center gap-3">
                     <span class="flex size-11 items-center justify-center rounded-full bg-mint text-sm font-semibold text-brand">{{ \App\Data\Posts::initials($post['author']) }}</span>
                     <div>
                         <p class="text-sm font-semibold">{{ $post['author'] }}</p>
-                        <p class="text-[13px] text-muted">{{ $post['role'] }} &nbsp;·&nbsp; Published {{ $date }}</p>
+                        <p class="text-[13px] text-white/70">{{ $post['role'] }} &nbsp;·&nbsp; Published {{ $date }}</p>
                     </div>
                 </div>
-                @include('partials.share', ['url' => $url, 'title' => urlencode($post['title'])])
+                @include('partials.share', ['url' => $url, 'title' => urlencode($post['title']), 'dark' => true])
             </div>
         </div>
     </div>
     </section>
 
     {{-- Cover --}}
-    <div class="mx-auto max-w-[1352px] px-6 lg:px-20">
-        @include('partials.cover', ['post' => $post, 'size' => 'hero', 'class' => 'h-56 rounded-[28px] sm:h-80 lg:h-[460px]'])
+    <div class="mx-auto -mt-0 max-w-[1352px] px-6 pt-8 lg:-mt-12 lg:px-20 lg:pt-0">
+        @include('partials.cover', ['post' => $post, 'size' => 'hero', 'class' => 'h-56 rounded-2xl sm:h-80 lg:h-[460px]'])
     </div>
 
     {{-- Body with table of contents --}}
     <div class="mx-auto grid max-w-[1352px] gap-10 px-6 py-12 lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-16 lg:px-20 lg:py-16">
         <aside class="lg:sticky lg:top-[110px] lg:self-start">
             <details class="group rounded-2xl border border-line bg-white p-5 lg:open:border-line" open>
-                <summary class="flex cursor-pointer list-none items-center justify-between font-display text-xs font-bold tracking-[0.08em] text-brand lg:pointer-events-none [&::-webkit-details-marker]:hidden">
+                <summary class="flex cursor-pointer list-none items-center justify-between font-display text-xs font-semibold tracking-[0.14em] text-accent-dark lg:pointer-events-none [&::-webkit-details-marker]:hidden">
                     ON THIS PAGE <span class="text-muted transition group-open:rotate-180 lg:hidden">▾</span>
                 </summary>
                 <ol class="mt-4 flex flex-col gap-1 border-l border-line">
@@ -55,7 +55,7 @@
             <div class="bg-brand-gradient mt-5 hidden rounded-2xl p-5 text-white lg:block">
                 <p class="font-display text-lg font-bold leading-snug">See MetaLink Vision in action</p>
                 <p class="mt-2 text-sm opacity-85">AI-powered CRM, marketing automation and business intelligence in one platform.</p>
-                <a href="#" class="mt-4 inline-block rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-brand">Book a free demo</a>
+                <a href="#" class="btn-primary mt-4 px-5 py-2.5 text-sm">Book a free demo</a>
             </div>
         </aside>
 
@@ -63,12 +63,12 @@
             @include($post['body'] ?? 'blog.content.placeholder', ['post' => $post])
 
             {{-- End-of-article CTA --}}
-            <div class="bg-brand-gradient !mt-12 rounded-[28px] p-8 text-white lg:p-10">
-                <p class="font-display text-sm font-medium tracking-wide opacity-80">READY TO TRANSFORM YOUR SALES PROCESS?</p>
+            <div class="bg-brand-gradient !mt-12 rounded-2xl p-8 text-white lg:p-10">
+                <p class="font-display text-sm font-semibold tracking-[0.14em] text-accent">READY TO TRANSFORM YOUR SALES PROCESS?</p>
                 <p class="mt-2 font-display text-[28px] font-bold leading-tight lg:text-[34px]">Capture. Qualify. Engage. Convert. Grow.</p>
                 <div class="mt-6 flex flex-wrap gap-3">
-                    <a href="#" class="rounded-full bg-white px-6 py-3.5 text-[15px] font-semibold text-brand">Book a free CRM demo</a>
-                    <a href="#" class="rounded-full border-[1.5px] border-white/70 px-6 py-3.5 text-[15px] font-semibold text-white">Start free trial</a>
+                    <a href="#" class="btn-primary px-6 py-3.5 text-[15px]">Book a free CRM demo</a>
+                    <a href="#" class="rounded-md border-[1.5px] border-white/70 px-6 py-3.5 text-[15px] font-semibold text-white">Start free trial</a>
                 </div>
             </div>
 
@@ -94,7 +94,7 @@
         <div class="mx-auto flex max-w-[1512px] flex-col gap-8 px-6 py-16 lg:px-20 lg:py-20">
             <div class="flex items-end justify-between">
                 <div class="flex flex-col gap-2">
-                    <p class="font-display text-[13px] font-medium tracking-wide text-brand">KEEP READING</p>
+                    <p class="font-display text-[13px] font-semibold tracking-[0.14em] text-accent-dark">KEEP READING</p>
                     <h2 class="font-display text-[28px] font-bold lg:text-[40px]">Related articles</h2>
                 </div>
                 <a href="{{ route('blog.index') }}" class="hidden text-sm font-semibold text-brand sm:block">View all →</a>

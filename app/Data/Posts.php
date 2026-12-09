@@ -30,7 +30,7 @@ class Posts
                 'role' => 'Product & Growth',
                 'date' => '2026-12-09',
                 'read_time' => 9,
-                'gradient' => 'from-[#36ab9f] to-[#1a746e]',
+                'gradient' => 'from-[#0b6672] to-[#00383f]',
                 'icon' => 'sparkle',
                 'body' => 'blog.content.ai-sales-crm',
                 'toc' => [
@@ -52,7 +52,7 @@ class Posts
                 'role' => 'Sales Lead',
                 'date' => '2026-12-03',
                 'read_time' => 6,
-                'gradient' => 'from-[#36ab9f] to-[#1a746e]',
+                'gradient' => 'from-[#0b6672] to-[#00383f]',
                 'icon' => 'chart',
             ],
             [
@@ -64,7 +64,7 @@ class Posts
                 'role' => 'Automation Specialist',
                 'date' => '2026-12-01',
                 'read_time' => 5,
-                'gradient' => 'from-[#388c85] to-[#0a4040]',
+                'gradient' => 'from-[#0e7f8c] to-[#063f46]',
                 'icon' => 'bolt',
             ],
             [
@@ -76,7 +76,7 @@ class Posts
                 'role' => 'Customer Success',
                 'date' => '2026-11-27',
                 'read_time' => 7,
-                'gradient' => 'from-[#2a968c] to-[#16655f]',
+                'gradient' => 'from-[#13a3b3] to-[#0a5560]',
                 'icon' => 'users',
             ],
             [
@@ -88,7 +88,7 @@ class Posts
                 'role' => 'Marketing Manager',
                 'date' => '2026-11-24',
                 'read_time' => 4,
-                'gradient' => 'from-[#36ab9f] to-[#1a746e]',
+                'gradient' => 'from-[#0b6672] to-[#00383f]',
                 'icon' => 'inbox',
             ],
             [
@@ -100,7 +100,7 @@ class Posts
                 'role' => 'Product',
                 'date' => '2026-11-20',
                 'read_time' => 3,
-                'gradient' => 'from-[#388c85] to-[#0a4040]',
+                'gradient' => 'from-[#0e7f8c] to-[#063f46]',
                 'icon' => 'sparkle',
             ],
             [
@@ -112,7 +112,7 @@ class Posts
                 'role' => 'Sales Lead',
                 'date' => '2026-11-17',
                 'read_time' => 8,
-                'gradient' => 'from-[#2a968c] to-[#16655f]',
+                'gradient' => 'from-[#13a3b3] to-[#0a5560]',
                 'icon' => 'chart',
             ],
         ];

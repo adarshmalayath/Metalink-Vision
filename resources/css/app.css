@@ -5,21 +5,28 @@
 
 @theme {
     --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
-    --font-display: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
-    --color-brand: #0f6b66;
-    --color-brand-light: #36ab9f;
-    --color-brand-dark: #1a746e;
-    --color-mint: #e6f3f1;
-    --color-ink: #0b2b2b;
-    --color-muted: #5b6b69;
-    --color-line: #dee8e6;
+    --font-display: 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif;
+    /* MetaLink Vision brand (metalink.vision) */
+    --color-brand: #063f46;        /* dark teal: links, active states */
+    --color-brand-light: #13a3b3;  /* cyan accent for markers and numbers */
+    --color-accent: #2ac8d2;       /* bright cyan ("VISION") */
+    --color-accent-dark: #0c8b99;  /* cyan for small text on white */
+    --color-cta: #c2412c;          /* red-orange call-to-action */
+    --color-cta-dark: #a5351f;
+    --color-mint: #e4f5f7;
+    --color-ink: #00383f;
+    --color-muted: #4b6c71;
+    --color-line: #d6e6e8;
 }
 
 html { scroll-behavior: smooth; }
 
-.bg-brand-gradient { background-image: linear-gradient(155deg, #36ab9f 0%, #1a746e 71%); }
-.bg-footer-gradient { background-image: linear-gradient(167deg, #2a968c 0%, #16655f 71%); }
-.bg-hero-glow { background: radial-gradient(ellipse 75% 40% at 50% 38%, #e6f3f1 0%, #ffffff 100%); }
+.bg-brand-gradient { background-image: linear-gradient(155deg, #0a5560 0%, #00383f 75%); }
+.bg-footer-gradient { background-color: #00383f; }
+.bg-hero-dark { background: radial-gradient(ellipse 70% 80% at 70% 40%, #0a5763 0%, #04434b 45%, #00363d 100%); }
+
+.btn-primary { display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; background: var(--color-cta); color: #fff; font-weight: 600; transition: background-color .15s; }
+.btn-primary:hover { background: var(--color-cta-dark); }
 
 /* Long-form article typography */
 .article-body { color: var(--color-ink); font-size: 1.0625rem; line-height: 1.75; }
@@ -34,4 +41,4 @@ html { scroll-behavior: smooth; }
 .article-body li::marker { color: var(--color-brand-light); }
 .article-body strong { color: var(--color-ink); font-weight: 600; }
 .article-body .lead { font-size: 1.2rem; color: var(--color-ink); }
-.article-body blockquote { border-left: 4px solid var(--color-brand-light); background: var(--color-mint); border-radius: 0 16px 16px 0; padding: 1.1em 1.4em; font-family: var(--font-display); font-size: 1.25rem; font-weight: 500; color: var(--color-brand); }
+.article-body blockquote { border-left: 4px solid var(--color-accent); background: var(--color-mint); border-radius: 0 12px 12px 0; padding: 1.1em 1.4em; font-family: var(--font-display); font-size: 1.15rem; font-weight: 500; color: var(--color-ink); }
