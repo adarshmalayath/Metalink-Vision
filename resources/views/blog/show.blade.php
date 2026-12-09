@@ -64,8 +64,8 @@
 
             {{-- End-of-article CTA --}}
             <div class="bg-brand-gradient !mt-12 rounded-[28px] p-8 text-white lg:p-10">
-                <p class="font-display text-sm font-medium tracking-wide opacity-80">READY TO TRANSFORM YOUR SALES PROCESS?</p>
-                <p class="mt-2 font-display text-[28px] font-bold leading-tight lg:text-[34px]">Capture. Qualify. Engage. Convert. Grow.</p>
+                <p class="font-display text-sm font-medium tracking-wide !text-accent">READY TO TRANSFORM YOUR SALES PROCESS?</p>
+                <p class="mt-2 font-display text-[28px] font-bold leading-tight !text-white lg:text-[34px]">Capture. Qualify. Engage. Convert. Grow.</p>
                 <div class="mt-6 flex flex-wrap gap-3">
                     <a href="#" class="rounded-full bg-cta px-6 py-3.5 text-[15px] font-semibold text-white hover:bg-cta-dark">Book a free CRM demo</a>
                     <a href="#" class="rounded-full border-[1.5px] border-white/70 px-6 py-3.5 text-[15px] font-semibold text-white">Start free trial</a>
