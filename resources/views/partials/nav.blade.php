@@ -11,11 +11,11 @@
 
         <div class="hidden items-center gap-5 lg:flex">
             <a href="#" class="text-[15px] font-semibold text-ink">Log in</a>
-            <a href="#" class="btn-primary px-6 py-3 text-[15px]">Start free trial</a>
+            <a href="#" class="rounded-full px-6 py-3.5 text-[15px] font-semibold text-white bg-cta hover:bg-cta-dark shadow-[0_6px_8px_rgba(194,65,44,0.25)]">Start free trial</a>
         </div>
 
         <details class="group lg:hidden">
-            <summary class="flex size-10 cursor-pointer list-none items-center justify-center rounded-md border border-line [&::-webkit-details-marker]:hidden" aria-label="Menu">
+            <summary class="flex size-10 cursor-pointer list-none items-center justify-center rounded-full border border-line [&::-webkit-details-marker]:hidden" aria-label="Menu">
                 <svg class="size-5 text-ink" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
             </summary>
             <div class="absolute inset-x-0 top-[72px] border-b border-line bg-white px-6 pb-6 pt-2 shadow-lg">
@@ -23,8 +23,8 @@
                     <a href="{{ $href }}" class="block border-b border-line py-3 text-base {{ $label === 'Blog' ? 'font-semibold text-brand' : 'font-medium text-ink' }}">{{ $label }}</a>
                 @endforeach
                 <div class="mt-5 flex gap-3">
-                    <a href="#" class="flex-1 rounded-md border-[1.5px] border-brand py-3 text-center font-semibold text-brand">Log in</a>
-                    <a href="#" class="btn-primary flex-1 py-3">Start free trial</a>
+                    <a href="#" class="flex-1 rounded-full border-[1.5px] border-brand py-3 text-center font-semibold text-brand">Log in</a>
+                    <a href="#" class="flex-1 rounded-full bg-cta py-3 text-center font-semibold text-white">Start free trial</a>
                 </div>
             </div>
         </details>
