@@ -98,7 +98,7 @@
 <p>An AI Sales CRM can support this process through a structured workflow.</p>
 <div class="grid grid-cols-2 gap-3 sm:grid-cols-5">
     @foreach (['Capture', 'Qualify', 'Engage', 'Convert', 'Grow'] as $i => $step)
-        <div class="rounded-2xl bg-mint p-4 text-center">
+        <div class="rounded-2xl bg-mint p-4 text-center transition-transform duration-300 ease-out hover:scale-110 motion-reduce:transition-none">
             <span class="font-display text-xs font-bold text-brand-light">STEP {{ $i + 1 }}</span>
             <p class="font-display text-lg font-bold !text-brand">{{ $step }}</p>
         </div>
