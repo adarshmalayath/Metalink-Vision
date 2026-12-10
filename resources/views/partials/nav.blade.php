@@ -53,7 +53,7 @@
     unset($menu);
 
     // Top-level order: a string is a plain link, an array key refers to a dropdown above.
-    $nav = [['Home', route('home'), request()->routeIs('home')], 'features', ['Pricing', route('pricing'), request()->routeIs('pricing')], 'resources', ['About', '#']];
+    $nav = [['Home', route('home'), request()->routeIs('home')], 'features', 'resources', ['Pricing', route('pricing'), request()->routeIs('pricing')], ['About', '#']];
 @endphp
 <header class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
     <div class="relative mx-auto flex h-[72px] max-w-[1512px] items-center justify-between px-6 lg:h-[84px] lg:px-20">
