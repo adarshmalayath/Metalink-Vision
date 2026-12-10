@@ -26,18 +26,18 @@
                 <button type="button" class="flex h-full cursor-pointer items-center border-b-2 border-transparent pt-0.5 group-data-open:border-accent {{ $resourcesActive ? 'font-semibold text-brand' : 'text-muted hover:text-ink group-data-open:text-ink' }}" aria-expanded="false" aria-controls="resources-menu" data-dropdown-trigger>Resources</button>
 
                 <div id="resources-menu" class="invisible absolute left-1/2 top-full w-[min(860px,calc(100vw-48px))] -translate-x-1/2 translate-y-2 opacity-0 transition duration-150 group-data-open:visible group-data-open:translate-y-0 group-data-open:opacity-100" data-dropdown-panel>
-                    <div class="grid grid-cols-[1fr_1fr_260px] overflow-hidden rounded-b-2xl shadow-[0_24px_48px_rgba(0,56,63,0.25)]">
+                    <div class="grid grid-cols-[1fr_1fr_260px] divide-x divide-line overflow-hidden rounded-b-2xl border border-t-0 border-line bg-mint shadow-[0_24px_48px_rgba(0,56,63,0.18)]">
                         @foreach ($resources as $group => $items)
-                            <div class="bg-brand-gradient px-9 py-9">
-                                <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent">{{ $group }}</p>
+                            <div class="px-9 py-9">
+                                <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent-dark">{{ $group }}</p>
                                 <ul class="mt-6 space-y-2">
                                     @foreach ($items as $item)
                                         <li>
-                                            <a href="{{ $item['href'] }}" class="-mx-3 flex gap-4 rounded-xl px-3 py-3 text-white hover:bg-white/10 focus-visible:bg-white/10 focus-visible:outline-none" @if ($item['active']) aria-current="page" @endif>
-                                                @include('partials.icon', ['name' => $item['icon'], 'class' => 'mt-0.5 size-6 shrink-0 text-accent'])
+                                            <a href="{{ $item['href'] }}" class="-mx-3 flex gap-4 rounded-xl px-3 py-3 text-ink transition-colors hover:bg-white hover:text-brand focus-visible:bg-white focus-visible:text-brand focus-visible:outline-none" @if ($item['active']) aria-current="page" @endif>
+                                                @include('partials.icon', ['name' => $item['icon'], 'class' => 'mt-0.5 size-6 shrink-0 text-brand-light'])
                                                 <span>
                                                     <span class="block font-display text-base font-medium">{{ $item['label'] }}</span>
-                                                    <span class="mt-0.5 block text-sm font-normal text-white/75">{{ $item['desc'] }}</span>
+                                                    <span class="mt-0.5 block text-sm font-normal text-muted">{{ $item['desc'] }}</span>
                                                 </span>
                                             </a>
                                         </li>
@@ -45,7 +45,7 @@
                                 </ul>
                             </div>
                         @endforeach
-                        <div class="bg-mint px-8 py-9">
+                        <div class="px-8 py-9">
                             <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent-dark">Featured read</p>
                             <a href="{{ route('blog.show', 'ai-sales-crm') }}" class="group/feat mt-6 block">
                                 <span class="block font-display text-base font-semibold leading-snug text-ink group-hover/feat:text-brand">AI Sales CRM: how AI is transforming B2B sales</span>
