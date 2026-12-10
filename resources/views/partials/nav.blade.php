@@ -1,29 +1,28 @@
 @php
-    $ml = 'https://metalink.vision';
     $blogActive = request()->routeIs('blog.*');
 
-    // Dropdown menus. Features mirrors the Features menu on metalink.vision; Events and Webinars pages don't exist yet ('#').
+    // Dropdown menus. Features copy mirrors metalink.vision but stays on this site: its pages don't exist here yet ('#'), nor do Events and Webinars.
     $menus = [
         'features' => [
             'label' => 'Features',
             'groups' => [
                 'Products' => [
-                    ['label' => 'AI Sales CRM', 'desc' => 'Capture, qualify, and convert leads in one CRM', 'href' => "$ml/ai-sales", 'icon' => 'inbox'],
-                    ['label' => 'AI Sales Intelligence', 'desc' => 'Predictive scoring, forecasting, and analytics', 'href' => "$ml/ai-sales-intelligence", 'icon' => 'chart'],
-                    ['label' => 'Marketing AI', 'desc' => 'Automation, SEO, content, and LinkedIn outreach', 'href' => "$ml/marketing-ai", 'icon' => 'megaphone'],
+                    ['label' => 'AI Sales CRM', 'desc' => 'Capture, qualify, and convert leads in one CRM', 'href' => '#', 'icon' => 'inbox'],
+                    ['label' => 'AI Sales Intelligence', 'desc' => 'Predictive scoring, forecasting, and analytics', 'href' => '#', 'icon' => 'chart'],
+                    ['label' => 'Marketing AI', 'desc' => 'Automation, SEO, content, and LinkedIn outreach', 'href' => '#', 'icon' => 'megaphone'],
                 ],
                 'Explore' => [
-                    ['label' => 'Solutions', 'desc' => 'Marketing problems we solve for growth teams', 'href' => "$ml/solutions", 'icon' => 'lightbulb'],
-                    ['label' => 'Platform Overview', 'desc' => 'CRM, marketing, and sales intelligence together', 'href' => "$ml/features", 'icon' => 'grid'],
-                    ['label' => 'About MetaLink Vision', 'desc' => 'Mission, story, and why teams choose us', 'href' => "$ml/about", 'icon' => 'info'],
+                    ['label' => 'Solutions', 'desc' => 'Marketing problems we solve for growth teams', 'href' => '#', 'icon' => 'lightbulb'],
+                    ['label' => 'Platform Overview', 'desc' => 'CRM, marketing, and sales intelligence together', 'href' => '#', 'icon' => 'grid'],
+                    ['label' => 'About MetaLink Vision', 'desc' => 'Mission, story, and why teams choose us', 'href' => '#', 'icon' => 'info'],
                 ],
             ],
             'aside' => [
                 'eyebrow' => 'The MetaLink Vision Platform',
                 'text' => 'AI-powered CRM, sales intelligence, and marketing automation in one connected system.',
                 'links' => [
-                    ['label' => 'Overview of all features', 'href' => "$ml/features"],
-                    ['label' => 'Book a free demo', 'href' => "$ml/contact?intent=demo#contact"],
+                    ['label' => 'Overview of all features', 'href' => '#'],
+                    ['label' => 'Book a free demo', 'href' => '#'],
                 ],
             ],
         ],
