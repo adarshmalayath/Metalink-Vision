@@ -13,6 +13,8 @@ class ExampleTest extends TestCase
 
     public function test_blog_list_and_post_pages_load(): void
     {
+        $this->withoutVite();
+
         $this->get('/blog')->assertOk()->assertSee('aria-label="Search articles"', false);
         $this->get('/blog/ai-sales-crm')->assertOk();
         $this->get('/blog/does-not-exist')->assertNotFound();
