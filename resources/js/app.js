@@ -19,6 +19,7 @@ document.querySelectorAll('[data-dropdown]').forEach((root) => {
     trigger.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowDown') {
             e.preventDefault();
+            e.stopPropagation();
             setOpen(true);
             links()[0]?.focus();
         }
