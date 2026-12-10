@@ -61,8 +61,8 @@
             @endforeach
         </nav>
 
-        <div class="hidden items-center gap-5 lg:flex">
-            <a href="#" class="text-[15px] font-semibold text-ink">Log in</a>
+        <div class="hidden items-center gap-3 lg:flex">
+            <a href="#" class="rounded-full border-[1.5px] border-transparent px-6 py-3 text-[15px] font-semibold text-ink transition-colors duration-150 hover:border-brand hover:bg-mint hover:text-brand focus-visible:border-brand focus-visible:bg-mint focus-visible:text-brand focus-visible:outline-none">Log in</a>
             <a href="#" class="rounded-full px-6 py-3.5 text-[15px] font-semibold text-white bg-cta hover:bg-cta-dark shadow-[0_6px_8px_rgba(194,65,44,0.25)]">Start free trial</a>
         </div>
 
@@ -105,7 +105,7 @@
                     <a href="{{ $href }}" class="block border-b border-line py-3 text-base font-medium text-ink">{{ $label }}</a>
                 @endforeach
                 <div class="mt-5 flex gap-3">
-                    <a href="#" class="flex-1 rounded-full border-[1.5px] border-brand py-3 text-center font-semibold text-brand">Log in</a>
+                    <a href="#" class="flex-1 rounded-full border-[1.5px] border-brand py-3 text-center font-semibold text-brand transition-colors hover:bg-mint active:bg-mint">Log in</a>
                     <a href="#" class="flex-1 rounded-full bg-cta py-3 text-center font-semibold text-white">Start free trial</a>
                 </div>
             </div>
