@@ -6,9 +6,12 @@ use Tests\TestCase;
 
 class ExampleTest extends TestCase
 {
-    public function test_home_redirects_to_the_blog(): void
+    public function test_home_and_pricing_pages_load(): void
     {
-        $this->get('/')->assertRedirect('/blog');
+        $this->withoutVite();
+
+        $this->get('/')->assertOk()->assertSee('Why Choose METALINK VISION?');
+        $this->get('/pricing')->assertOk()->assertSee('Price on request');
     }
 
     public function test_blog_list_and_post_pages_load(): void
