@@ -42,7 +42,7 @@
     {{-- Body with table of contents --}}
     <div class="mx-auto grid max-w-[1352px] gap-10 px-6 py-12 lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-16 lg:px-20 lg:py-16">
         <aside class="lg:sticky lg:top-[110px] lg:self-start">
-            <details class="group rounded-2xl border border-line bg-white p-5 lg:open:border-line" open>
+            <details class="group rounded-2xl border border-line bg-white p-5 transition-colors duration-300 hover:border-line-dark " open>
                 <summary class="flex cursor-pointer list-none items-center justify-between font-display text-xs font-bold tracking-[0.08em] text-accent-dark lg:pointer-events-none [&::-webkit-details-marker]:hidden">
                     ON THIS PAGE <span class="text-muted transition group-open:rotate-180 lg:hidden">▾</span>
                 </summary>
@@ -73,7 +73,7 @@
             </div>
 
             {{-- Author box --}}
-            <div class="!mt-10 flex items-start gap-4 rounded-2xl border border-line bg-white p-6">
+            <div class="!mt-10 flex items-start gap-4 rounded-2xl border border-line bg-white p-6 transition-colors duration-300 hover:border-line-dark">
                 <span class="flex size-14 shrink-0 items-center justify-center rounded-full bg-mint font-semibold text-brand">{{ \App\Data\Posts::initials($post['author']) }}</span>
                 <div>
                     <p class="text-xs font-medium tracking-wide text-muted">WRITTEN BY</p>

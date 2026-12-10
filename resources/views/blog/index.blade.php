@@ -29,7 +29,7 @@
     {{-- Featured post --}}
     @if (! $activeCategory && $q === '')
         <section class="mx-auto max-w-[1512px] px-6 pb-8 pt-4 lg:px-20 lg:pb-10 lg:pt-6">
-            <a href="{{ route('blog.show', $featured['slug']) }}" class="group flex flex-col overflow-hidden rounded-[28px] border border-line bg-white shadow-[0_16px_40px_rgba(11,43,43,0.08)] lg:flex-row">
+            <a href="{{ route('blog.show', $featured['slug']) }}" class="group flex flex-col overflow-hidden rounded-[28px] border border-line bg-white transition-colors duration-300 hover:border-line-dark shadow-[0_16px_40px_rgba(11,43,43,0.08)] lg:flex-row">
                 @include('partials.cover', ['post' => $featured, 'size' => 'featured', 'class' => 'h-60 shrink-0 lg:h-auto lg:min-h-[500px] lg:w-[52%]'])
                 <div class="flex flex-col items-start justify-center gap-4 p-6 lg:gap-[18px] lg:px-14 lg:py-12">
                     <div class="flex items-center gap-2">

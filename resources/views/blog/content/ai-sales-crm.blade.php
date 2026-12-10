@@ -32,7 +32,7 @@
         ['Limited sales visibility', 'Without centralised reporting, managers may struggle to understand pipeline progress and team performance.'],
         ['Time-consuming administration', 'Updating customer records, managing tasks and preparing reports can reduce the time available for actual selling.'],
     ] as $i => [$t, $d])
-        <div class="rounded-2xl border border-line bg-white p-5 {{ $loop->last ? 'sm:col-span-2' : '' }}">
+        <div class="rounded-2xl border border-line bg-white p-5 transition-colors duration-300 hover:border-line-dark {{ $loop->last ? 'sm:col-span-2' : '' }}">
             <span class="font-display text-sm font-bold text-brand-light">0{{ $i + 1 }}</span>
             <p class="mt-1 font-display text-lg font-bold !text-ink">{{ $t }}</p>
             <p class="mt-1 text-[15px] leading-relaxed text-muted">{{ $d }}</p>
@@ -52,7 +52,7 @@
 <p>An AI Sales CRM helps businesses organise leads from different channels, including:</p>
 <div class="flex flex-wrap gap-2">
     @foreach (['Website enquiries', 'Email campaigns', 'LinkedIn', 'Social media', 'Telephone enquiries', 'Online registration forms', 'Advertising campaigns'] as $c)
-        <span class="rounded-full border border-line bg-white px-3.5 py-1.5 text-sm font-medium text-ink">{{ $c }}</span>
+        <span class="rounded-full border border-line bg-white px-3.5 py-1.5 text-sm font-medium text-ink transition duration-300 ease-out hover:scale-110 hover:border-line-dark motion-reduce:transition-none">{{ $c }}</span>
     @endforeach
 </div>
 <p>A centralised lead management system helps teams maintain a clear view of potential customers.</p>
@@ -61,7 +61,7 @@
 <p>Sales pipeline management gives businesses visibility into where each opportunity stands. Typical stages include:</p>
 <ol class="!list-none !pl-0 flex flex-wrap items-center gap-2 text-sm font-medium">
     @foreach (['New Lead', 'Contacted', 'Qualified', 'Meeting Scheduled', 'Proposal Sent', 'Negotiation', 'Won or Lost'] as $s)
-        <li class="!mt-0 flex items-center gap-2"><span class="rounded-lg bg-mint px-3 py-2 text-brand">{{ $s }}</span>@unless($loop->last)<span class="text-brand-light">→</span>@endunless</li>
+        <li class="!mt-0 flex items-center gap-2"><span class="rounded-lg bg-mint px-3 py-2 text-brand transition-transform duration-300 ease-out hover:scale-110 motion-reduce:transition-none">{{ $s }}</span>@unless($loop->last)<span class="text-brand-light">→</span>@endunless</li>
     @endforeach
 </ol>
 <p>Sales managers can monitor opportunities, identify delays and improve sales follow-up processes.</p>
@@ -120,7 +120,7 @@
         'Marketing Automation' => 'Support marketing campaigns and customer engagement.',
         'AI Insights' => 'Gain visibility into sales activities and business performance.',
     ] as $t => $d)
-        <div class="flex gap-3 rounded-2xl border border-line bg-white p-4">
+        <div class="flex gap-3 rounded-2xl border border-line bg-white p-4 transition-colors duration-300 hover:border-line-dark">
             <span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-mint text-brand">✓</span>
             <div><p class="font-semibold !text-ink">{{ $t }}</p><p class="text-[15px] leading-snug text-muted">{{ $d }}</p></div>
         </div>
@@ -129,7 +129,7 @@
 <p>By bringing these capabilities together, MetaLink Vision aims to help businesses improve productivity, strengthen customer relationships and manage their sales operations more effectively.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
-<div class="divide-y divide-line rounded-2xl border border-line bg-white">
+<div class="divide-y divide-line rounded-2xl border border-line bg-white transition-colors duration-300 hover:border-line-dark">
     @foreach ([
         'What is an AI Sales CRM?' => 'An AI Sales CRM is customer relationship management software that uses artificial intelligence to support lead qualification, sales activities, customer insights and workflow automation.',
         'How does AI CRM help sales teams?' => 'It can help sales teams organise leads, prioritise prospects, automate repetitive tasks, manage follow-ups and analyse sales performance.',
