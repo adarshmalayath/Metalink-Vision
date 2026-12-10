@@ -53,11 +53,11 @@
     unset($menu);
 
     // Top-level order: a string is a plain link, an array key refers to a dropdown above.
-    $nav = [['Home', '#'], 'features', ['Pricing', route('pricing'), request()->routeIs('pricing')], 'resources', ['About', '#']];
+    $nav = [['Home', route('home'), request()->routeIs('home')], 'features', ['Pricing', route('pricing'), request()->routeIs('pricing')], 'resources', ['About', '#']];
 @endphp
 <header class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
     <div class="relative mx-auto flex h-[72px] max-w-[1512px] items-center justify-between px-6 lg:h-[84px] lg:px-20">
-        <a href="{{ route('blog.index') }}" class="shrink-0"><img src="{{ asset('images/metalink-vision-logo.webp') }}" alt="MetaLink Vision — Smarter CRM. Clearer Vision." width="492" height="80" class="h-7 w-auto lg:h-8"></a>
+        <a href="{{ route('home') }}" class="shrink-0"><img src="{{ asset('images/metalink-vision-logo.webp') }}" alt="MetaLink Vision — Smarter CRM. Clearer Vision." width="492" height="80" class="h-7 w-auto lg:h-8"></a>
 
         <nav class="hidden h-full items-center gap-9 text-[15px] font-medium lg:flex" aria-label="Main">
             @foreach ($nav as $entry)
