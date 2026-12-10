@@ -7,13 +7,13 @@ namespace App\Data;
  */
 class Home
 {
-    public const DEMO_URL = 'https://metalink.vision/contact?intent=demo&from=home&cta=Book%20a%20free%20demo#contact';
+    public const DEMO_URL = '#'; // placeholder until this site has its own contact page
 
-    public const SALES_URL = 'https://metalink.vision/contact?intent=sales&from=home&cta=Talk%20to%20sales#contact';
+    public const SALES_URL = '#'; // placeholder until this site has its own contact page
 
-    public const START_URL = 'https://metalink.vision/contact?intent=demo&cta=Get%20Started%20Free#contact';
+    public const START_URL = '#'; // placeholder until this site has its own contact page
 
-    public const VIEW_DEMO_URL = 'https://metalink.vision/contact?intent=demo&cta=View%20Demo#contact';
+    public const VIEW_DEMO_URL = '#'; // placeholder until this site has its own contact page
 
     public const WHY = [
         ['inbox', 'AI-Powered Lead Management', 'Capture leads from websites, ads, WhatsApp, email, and social channels. Automatically score, qualify, and prioritize prospects to improve conversion rates.'],
