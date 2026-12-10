@@ -8,11 +8,21 @@ use Tests\TestCase;
 class ExampleTest extends TestCase
 {
     /**
-     * A basic test example.
+     * The home page redirects to the blog.
      */
-    public function test_the_application_returns_a_successful_response(): void
+    public function test_the_home_page_redirects_to_the_blog(): void
     {
         $response = $this->get('/');
+
+        $response->assertRedirect('/blog');
+    }
+
+    /**
+     * The blog index returns a successful response.
+     */
+    public function test_the_blog_page_returns_a_successful_response(): void
+    {
+        $response = $this->get('/blog');
 
         $response->assertStatus(200);
     }
