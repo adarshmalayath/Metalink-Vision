@@ -17,6 +17,7 @@
     --color-ink: #00383f;
     --color-muted: #4b6c71;
     --color-line: #d6e6e8;
+    --color-line-dark: #5c979e;    /* card border on hover */
 }
 
 html { scroll-behavior: smooth; }
