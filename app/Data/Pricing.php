@@ -8,9 +8,9 @@ namespace App\Data;
  */
 class Pricing
 {
-    public const DEMO_URL = 'https://metalink.vision/contact?intent=demo&from=pricing&cta=Book%20a%20free%20demo#contact';
+    public const DEMO_URL = '#'; // placeholder until this site has its own contact page
 
-    public const SALES_URL = 'https://metalink.vision/contact?intent=sales&from=pricing&cta=Talk%20to%20sales#contact';
+    public const SALES_URL = '#'; // placeholder until this site has its own contact page
 
     /** Every feature in the comparison, in the order the live site lists them. */
     public const FEATURES = [
