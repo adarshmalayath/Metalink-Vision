@@ -53,7 +53,7 @@
     unset($menu);
 
     // Top-level order: a string is a plain link, an array key refers to a dropdown above.
-    $nav = [['Home', '#'], 'features', ['Pricing', '#'], 'resources', ['About', '#']];
+    $nav = [['Home', '#'], 'features', ['Pricing', route('pricing'), request()->routeIs('pricing')], 'resources', ['About', '#']];
 @endphp
 <header class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
     <div class="relative mx-auto flex h-[72px] max-w-[1512px] items-center justify-between px-6 lg:h-[84px] lg:px-20">
@@ -62,7 +62,7 @@
         <nav class="hidden h-full items-center gap-9 text-[15px] font-medium lg:flex" aria-label="Main">
             @foreach ($nav as $entry)
                 @if (is_array($entry))
-                    <a href="{{ $entry[1] }}" class="text-muted hover:text-ink">{{ $entry[0] }}</a>
+                    <a href="{{ $entry[1] }}" class="{{ ($entry[2] ?? false) ? 'font-semibold text-brand' : 'text-muted hover:text-ink' }}" @if ($entry[2] ?? false) aria-current="page" @endif>{{ $entry[0] }}</a>
                 @else
                     @php($menu = $menus[$entry])
                     <div class="group flex h-full items-center" data-dropdown>
@@ -121,7 +121,7 @@
             <div class="absolute inset-x-0 top-[72px] max-h-[calc(100dvh-72px)] overflow-y-auto border-b border-line bg-white px-6 pb-6 pt-2 shadow-lg">
                 @foreach ($nav as $entry)
                     @if (is_array($entry))
-                        <a href="{{ $entry[1] }}" class="block border-b border-line py-3 text-base font-medium text-ink">{{ $entry[0] }}</a>
+                        <a href="{{ $entry[1] }}" class="block border-b border-line py-3 text-base {{ ($entry[2] ?? false) ? 'font-semibold text-brand' : 'font-medium text-ink' }}" @if ($entry[2] ?? false) aria-current="page" @endif>{{ $entry[0] }}</a>
                     @else
                         @php($menu = $menus[$entry])
                         <details class="group/acc border-b border-line" @if ($menu['active']) open @endif>
