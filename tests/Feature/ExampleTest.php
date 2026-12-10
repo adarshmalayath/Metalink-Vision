@@ -22,6 +22,8 @@ class ExampleTest extends TestCase
      */
     public function test_the_blog_page_returns_a_successful_response(): void
     {
+        $this->withoutVite();
+
         $response = $this->get('/blog');
 
         $response->assertStatus(200);
