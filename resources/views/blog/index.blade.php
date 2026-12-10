@@ -10,10 +10,10 @@
                 <p class="max-w-[640px] text-base leading-relaxed text-muted lg:text-lg">Practical playbooks on AI, sales and marketing for UK SMEs. Fresh every week from the MetaLink Vision team.</p>
             </div>
 
-            <form action="{{ route('blog.index') }}" method="get" class="flex h-14 w-full max-w-[560px] items-center gap-3 rounded-full border border-line bg-white py-2 pl-5 pr-2 lg:h-[60px]">
+            <form action="{{ route('blog.index') }}" method="get" class="flex h-14 w-full max-w-[560px] items-center gap-3 rounded-full border border-line bg-white focus-within:border-brand focus-within:ring-2 focus-within:ring-brand/30 py-2 pl-5 pr-2 lg:h-[60px]">
                 @if ($activeCategory)<input type="hidden" name="category" value="{{ $activeCategory }}">@endif
                 @include('partials.icon', ['name' => 'search', 'class' => 'size-5 shrink-0 text-muted'])
-                <input type="search" name="q" value="{{ $q }}" placeholder="Search articles, guides and stories" class="min-w-0 flex-1 bg-transparent text-[15px] placeholder:text-muted focus:outline-none">
+                <input type="search" name="q" value="{{ $q }}" aria-label="Search articles" placeholder="Search articles, guides and stories" class="min-w-0 flex-1 bg-transparent text-[15px] placeholder:text-muted focus:outline-none">
                 <button class="h-full rounded-full px-5 text-[15px] font-semibold text-white bg-cta hover:bg-cta-dark shadow-[0_6px_8px_rgba(194,65,44,0.25)] lg:px-6">Search</button>
             </form>
 

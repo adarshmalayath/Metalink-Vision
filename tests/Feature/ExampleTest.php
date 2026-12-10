@@ -2,18 +2,21 @@
 
 namespace Tests\Feature;
 
-// use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 class ExampleTest extends TestCase
 {
-    /**
-     * A basic test example.
-     */
-    public function test_the_application_returns_a_successful_response(): void
+    public function test_home_redirects_to_the_blog(): void
     {
-        $response = $this->get('/');
+        $this->get('/')->assertRedirect('/blog');
+    }
 
-        $response->assertStatus(200);
+    public function test_blog_list_and_post_pages_load(): void
+    {
+        $this->withoutVite();
+
+        $this->get('/blog')->assertOk()->assertSee('aria-label="Search articles"', false);
+        $this->get('/blog/ai-sales-crm')->assertOk();
+        $this->get('/blog/does-not-exist')->assertNotFound();
     }
 }
