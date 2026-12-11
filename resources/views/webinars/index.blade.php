@@ -12,7 +12,7 @@
 @section('content')
     {{-- Hero --}}
     <section class="bg-hero-glow">
-        <div class="mx-auto flex max-w-[1512px] flex-col items-center gap-6 px-6 pb-14 pt-14 text-center lg:px-20 lg:pb-20 lg:pt-24">
+        <div class="mx-auto flex max-w-[1512px] flex-col items-center gap-5 px-6 pb-8 pt-10 text-center lg:px-20 lg:pb-10 lg:pt-14">
             <p class="{{ $eyebrow }}">MetaLink Vision Webinars</p>
             <h1 class="max-w-[900px] font-display text-[38px] font-bold leading-[1.08] lg:text-[64px]">Join our live webinar</h1>
             <p class="max-w-[640px] text-base leading-relaxed text-muted lg:text-lg">Discover how AI-powered CRM and Marketing Automation can transform the way your business grows.</p>
@@ -23,20 +23,20 @@
     </section>
 
     {{-- Live --}}
-    <section id="upcoming" class="mx-auto max-w-[1512px] scroll-mt-24 px-6 py-14 lg:px-20 lg:py-20" aria-labelledby="upcoming-heading">
+    <section id="upcoming" class="mx-auto max-w-[1512px] scroll-mt-24 px-6 pb-12 pt-4 lg:px-20 lg:pb-16 lg:pt-6" aria-labelledby="upcoming-heading">
         <p class="{{ $eyebrow }}">{{ $ended ? 'Past webinar' : 'Upcoming' }}</p>
         <h2 id="upcoming-heading" class="mt-2 {{ $h2 }}">Join us live</h2>
-        <div class="mt-8 lg:mt-10">
+        <div class="mt-6">
             @include('partials.webinar-card')
         </div>
     </section>
 
     {{-- On demand --}}
-    <section id="on-demand" class="scroll-mt-24 bg-mint/60 py-14 lg:py-20" aria-labelledby="ondemand-heading">
+    <section id="on-demand" class="scroll-mt-24 bg-mint/60 py-12 lg:py-16" aria-labelledby="ondemand-heading">
         <div class="mx-auto max-w-[1512px] px-6 lg:px-20">
             <p class="{{ $eyebrow }}">On demand</p>
             <h2 id="ondemand-heading" class="mt-2 {{ $h2 }}">Watch whenever suits you</h2>
-            <div class="mt-8 flex flex-col items-center gap-4 rounded-[20px] border border-dashed border-line-dark/50 bg-white px-6 py-12 text-center lg:mt-10">
+            <div class="mt-6 flex flex-col items-center gap-3 rounded-[20px] border border-dashed border-line-dark/50 bg-white px-6 py-10 text-center">
                 <span class="flex size-14 items-center justify-center rounded-full bg-mint text-brand">
                     <svg class="ml-0.5 size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg>
                 </span>

@@ -13,8 +13,8 @@
 
 @section('content')
     {{-- Hero --}}
-    <section class="mx-auto max-w-[1512px] px-6 pt-8 lg:px-20 lg:pt-12">
-        <div class="bg-brand-gradient relative grid gap-10 overflow-hidden rounded-[28px] px-6 py-10 text-white shadow-[0_24px_60px_rgba(0,56,63,0.16)] lg:grid-cols-[1.5fr_1fr] lg:items-center lg:px-16 lg:py-16">
+    <section class="mx-auto max-w-[1512px] px-6 pt-6 lg:px-20 lg:pt-8">
+        <div class="bg-brand-gradient relative grid gap-10 overflow-hidden rounded-[28px] px-6 py-10 text-white shadow-[0_24px_60px_rgba(0,56,63,0.16)] lg:grid-cols-[1.5fr_1fr] lg:items-center lg:px-16 lg:py-12">
             <div class="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-white/[0.07] lg:size-[460px]" aria-hidden="true"></div>
             <div class="pointer-events-none absolute -bottom-28 -left-16 size-60 rounded-full bg-white/[0.05]" aria-hidden="true"></div>
             <div class="relative flex flex-col items-start gap-5">
@@ -38,7 +38,7 @@
     </section>
 
     {{-- List + sidebar --}}
-    <section id="event-list" class="mx-auto grid max-w-[1512px] scroll-mt-24 gap-10 px-6 py-12 lg:grid-cols-[1fr_380px] lg:gap-12 lg:px-20 lg:py-16">
+    <section id="event-list" class="mx-auto grid max-w-[1512px] scroll-mt-24 gap-10 px-6 pb-12 pt-10 lg:grid-cols-[1fr_380px] lg:gap-12 lg:px-20 lg:pb-14 lg:pt-12">
         <div class="flex min-w-0 flex-col gap-8">
             <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div class="inline-flex w-fit rounded-full bg-mint p-1" role="tablist" aria-label="Event time">
@@ -140,7 +140,7 @@
     </section>
 
     {{-- Contact --}}
-    <section class="mx-auto max-w-[1512px] px-6 pb-16 lg:px-20 lg:pb-24">
+    <section class="mx-auto max-w-[1512px] px-6 pb-14 lg:px-20 lg:pb-16">
         <div class="flex flex-col gap-6 rounded-[28px] bg-mint px-6 py-10 sm:flex-row sm:items-center sm:justify-between lg:px-14 lg:py-12">
             <div>
                 <h2 class="font-display text-2xl font-bold lg:text-[32px]">Questions about our events?</h2>
