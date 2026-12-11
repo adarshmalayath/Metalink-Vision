@@ -123,15 +123,9 @@ html { scroll-behavior: smooth; }
 @media (max-height: 820px) { .auth-hero-wrap { max-width: 340px; margin-top: 1rem; } }
 @media (max-height: 700px) { .auth-hero-wrap { display: none; } }
 
-/* Login: pulsing halo */
-.auth-halo { position: relative; width: 72px; height: 72px; display: grid; place-content: center; border-radius: 9999px; background: radial-gradient(circle, rgba(42,200,210,.25), rgba(6,63,70,.6)); border: 1px solid rgba(42,200,210,.5); box-shadow: 0 0 40px rgba(42,200,210,.45); }
-.auth-halo-ring { position: absolute; inset: -1px; border-radius: 9999px; border: 1px solid rgba(42,200,210,.6); animation: auth-ripple 2.8s ease-out infinite; }
-.auth-halo-ring.delay { animation-delay: 1.4s; }
-@keyframes auth-ripple { from { transform: scale(1); opacity: .9; } to { transform: scale(2.2); opacity: 0; } }
-
 .auth-rise { animation: auth-rise .7s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes auth-rise { from { opacity: 0; transform: translateY(18px); } }
 
 @media (prefers-reduced-motion: reduce) {
-    .auth-orb, .auth-grid, .auth-gradient-text, .auth-chip-dot, .auth-halo-ring, .auth-rise, .auth-hero-float, .auth-hero-link, .auth-hero-logo, .auth-hero-led, .auth-hero-steam { animation: none !important; }
+    .auth-orb, .auth-grid, .auth-gradient-text, .auth-chip-dot, .auth-rise, .auth-hero-float, .auth-hero-link, .auth-hero-logo, .auth-hero-led, .auth-hero-steam { animation: none !important; }
 }
