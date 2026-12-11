@@ -1,0 +1,23 @@
+# Local MySQL for accounts (register / login stored procedures).
+#   docker compose up -d        -> MySQL on 127.0.0.1:${DB_PORT:-3306}
+# database/mysql/*.sql runs once, on the first start (data kept in the mysql-data volume).
+services:
+  mysql:
+    image: mysql:8.4
+    ports:
+      - "${DB_PORT:-3306}:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-change_me_root}
+      MYSQL_DATABASE: ${DB_DATABASE:-metalink}
+      MYSQL_USER: ${DB_USERNAME:-metalink}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-change_me}
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./database/mysql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "--silent"]
+      interval: 5s
+      retries: 30
+
+volumes:
+  mysql-data:

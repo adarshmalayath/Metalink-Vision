@@ -68,7 +68,7 @@
                 <p class="mt-2 font-display text-[28px] font-bold leading-tight !text-white lg:text-[34px]">Capture. Qualify. Engage. Convert. Grow.</p>
                 <div class="mt-6 flex flex-wrap gap-3">
                     <a href="#" class="rounded-full bg-cta px-6 py-3.5 text-[15px] font-semibold text-white hover:bg-cta-dark">Book a free CRM demo</a>
-                    <a href="#" class="rounded-full border-[1.5px] border-white/70 px-6 py-3.5 text-[15px] font-semibold text-white">Start free trial</a>
+                    <a href="{{ route('register') }}" class="rounded-full border-[1.5px] border-white/70 px-6 py-3.5 text-[15px] font-semibold text-white">Start free trial</a>
                 </div>
             </div>
 
