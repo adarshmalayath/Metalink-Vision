@@ -24,23 +24,35 @@ class ExampleTest extends TestCase
         $this->get('/blog/does-not-exist')->assertNotFound();
     }
 
-    public function test_events_page_loads_with_filters(): void
+    public function test_events_page_shows_the_live_webinar(): void
     {
         $this->withoutVite();
+        $this->travelTo('2026-12-11');
 
-        $this->get('/events')->assertOk()->assertSee('Meet the people building smarter growth')->assertSee('href="'.route('events').'"', false);
-        $this->get('/events?when=past')->assertOk()->assertSee('Past events');
-        $this->get('/events?type=in-person')->assertOk();
-        $this->get('/events?month=2027-01')->assertOk()->assertSee('January 2027');
-        $this->get('/events?month=not-a-month&type=bogus')->assertOk();
+        $this->get('/events')->assertOk()
+            ->assertSee('The Future of B2B Sales: AI-Powered CRM &amp; Marketing Automation', false)
+            ->assertSee('Wednesday 16 December 2026')
+            ->assertSee(\App\Data\Events::WEBINAR['register_url'])
+            ->assertSee('href="'.route('events').'"', false);
     }
 
-    public function test_webinars_page_loads_with_topic_filter(): void
+    public function test_webinars_page_shows_live_webinar_and_empty_on_demand(): void
     {
         $this->withoutVite();
+        $this->travelTo('2026-12-11');
 
-        $this->get('/webinars')->assertOk()->assertSee('Join us live')->assertSee('Watch whenever suits you')->assertSee('href="'.route('webinars').'"', false);
-        $this->get('/webinars?topic=sales')->assertOk()->assertSee('Ditch the spreadsheets')->assertDontSee('Why AI lead scoring');
-        $this->get('/webinars?topic=bogus')->assertOk();
+        $this->get('/webinars')->assertOk()
+            ->assertSee('Join us live')
+            ->assertSee('Reserve your free place')
+            ->assertSee('No recordings yet')
+            ->assertSee('href="'.route('webinars').'"', false);
+    }
+
+    public function test_webinar_shows_as_ended_after_the_date(): void
+    {
+        $this->withoutVite();
+        $this->travelTo('2026-12-17');
+
+        $this->get('/events')->assertOk()->assertSee('This webinar has ended.')->assertDontSee('Reserve your free place');
     }
 }
