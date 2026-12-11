@@ -16,12 +16,6 @@
             <div class="auth-orbit-ring r3"><span></span></div>
             <div class="auth-orbit-core">MV</div>
         </div>
-
-        <ul class="mt-10 flex flex-wrap gap-3 lg:mt-12">
-            @foreach (['Argon2id-hashed password', 'JWT-secured session', 'Secure MySQL storage'] as $chip)
-                <li class="auth-chip"><span class="auth-chip-dot"></span>{{ $chip }}</li>
-            @endforeach
-        </ul>
     </div>
 
     {{-- Right: glass form card --}}
