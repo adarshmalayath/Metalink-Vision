@@ -9,7 +9,7 @@
         </h1>
         <p class="mt-4 max-w-md text-base text-white/65 lg:text-lg">Log in to your MetaLink Vision account.</p>
 
-        <div class="auth-hero-wrap mt-6 hidden max-w-[420px] lg:block">
+        <div class="auth-hero-wrap mt-6 hidden max-w-[420px] lg:ml-20 lg:block">
             @include('auth.partials.laptop-hero')
         </div>
     </div>
