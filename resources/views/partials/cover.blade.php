@@ -5,9 +5,9 @@
         @if ($size === 'card')
             <img src="{{ asset($post['image']) }}" alt="" loading="lazy" class="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-105">
         @else
-            {{-- Show the whole illustration (no cropping) and fade its edges into the card gradient --}}
+            {{-- Scale the illustration so its artwork (the middle ~70% of the 16:9 image) fills the box at any size; only empty background is trimmed, and the image edges fade into the card gradient --}}
             <div class="absolute inset-0 flex items-center justify-center [container-type:size]">
-                <img src="{{ asset($post['image']) }}" alt="" loading="eager" class="aspect-video w-[min(100cqw,177.78cqh)] [mask-composite:intersect] [mask-image:linear-gradient(to_bottom,transparent_0,#000_12%,#000_88%,transparent_100%),linear-gradient(to_right,transparent_0,#000_6%,#000_94%,transparent_100%)] [-webkit-mask-composite:source-in]">
+                <img src="{{ asset($post['image']) }}" alt="" loading="eager" class="aspect-video w-[min(142.86cqw,242.4cqh)] max-w-none shrink-0 translate-x-[3.75%] [mask-composite:intersect] [mask-image:linear-gradient(to_bottom,transparent_0,#000_12%,#000_88%,transparent_100%),linear-gradient(to_right,transparent_0,#000_6%,#000_94%,transparent_100%)] [-webkit-mask-composite:source-in]">
             </div>
         @endif
     @else
