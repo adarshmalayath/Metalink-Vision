@@ -3,6 +3,7 @@
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BlogController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\EventController;
 use App\Http\Middleware\AuthenticateWithJwt;
 use App\Http\Middleware\RedirectIfJwtAuthenticated;
 use Illuminate\Support\Facades\Route;
@@ -12,6 +13,8 @@ Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
 Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.show');
 Route::view('/pricing', 'pricing.index')->name('pricing');
 Route::view('/about', 'about.index')->name('about');
+Route::get('/events', [EventController::class, 'events'])->name('events');
+Route::get('/webinars', [EventController::class, 'webinars'])->name('webinars');
 
 Route::middleware(RedirectIfJwtAuthenticated::class)->group(function () {
     Route::get('/register', [AuthController::class, 'showRegister'])->name('register');

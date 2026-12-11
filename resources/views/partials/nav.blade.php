@@ -1,7 +1,7 @@
 @php
     $blogActive = request()->routeIs('blog.*');
 
-    // Dropdown menus. Features copy mirrors metalink.vision but stays on this site: its pages don't exist here yet ('#'), nor do Events and Webinars.
+    // Dropdown menus. Features copy mirrors metalink.vision but stays on this site: its pages don't exist here yet ('#').
     $menus = [
         'features' => [
             'label' => 'Features',
@@ -33,8 +33,8 @@
                     ['label' => 'Blog', 'desc' => 'The latest sales trends', 'href' => route('blog.index'), 'icon' => 'newspaper', 'active' => $blogActive],
                 ],
                 'Events and community' => [
-                    ['label' => 'Events', 'desc' => 'Connect with us', 'href' => '#', 'icon' => 'calendar'],
-                    ['label' => 'Webinars', 'desc' => 'Learn from experts', 'href' => '#', 'icon' => 'monitor'],
+                    ['label' => 'Events', 'desc' => 'Connect with us', 'href' => route('events'), 'icon' => 'calendar', 'active' => request()->routeIs('events')],
+                    ['label' => 'Webinars', 'desc' => 'Learn from experts', 'href' => route('webinars'), 'icon' => 'monitor', 'active' => request()->routeIs('webinars')],
                 ],
             ],
             'aside' => [
