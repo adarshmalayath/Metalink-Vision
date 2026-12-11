@@ -18,7 +18,7 @@
         </div>
 
         <ul class="mt-10 flex flex-wrap gap-3 lg:mt-12">
-            @foreach (['AES-256 encrypted password', 'JWT-secured session', 'Secure MySQL storage'] as $chip)
+            @foreach (['Argon2id-hashed password', 'JWT-secured session', 'Secure MySQL storage'] as $chip)
                 <li class="auth-chip"><span class="auth-chip-dot"></span>{{ $chip }}</li>
             @endforeach
         </ul>

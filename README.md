@@ -25,23 +25,21 @@ Featured post: `/blog/ai-sales-crm` ("AI Sales CRM: How Artificial Intelligence 
 
 How it works:
 
-- **MySQL 8.4** runs in Docker (`docker-compose.yml`). On first start it runs `database/mysql/01_schema.sql`: table `mv_users` and stored procedures `mv_register_user`, `mv_login_user`, `mv_get_user`. Laravel only ever calls these procedures (`app/Auth/MySqlUserDirectory.php`).
-- **AES-256**: passwords are encrypted inside MySQL with `AES_ENCRYPT` in `aes-256-cbc` mode, with a random 16-byte IV per password (stored as IV + ciphertext). The 32-byte key is `AUTH_AES_KEY` in `.env` and is passed to the procedure on each call; it is never stored in the database or in git.
+- **MySQL 8.4** runs in Docker (`docker-compose.yml`). On first start it runs `database/mysql/01_schema.sql`: table `mv_users` and stored procedures `mv_register_user`, `mv_login_user`, `mv_record_login`, `mv_update_password_hash`, `mv_get_user`. Laravel only ever calls these procedures (`app/Auth/MySqlUserDirectory.php`).
+- **Password hashing**: Laravel hashes passwords with **Argon2id** (one-way, salted) before calling MySQL, so the database only ever stores the hash. At login `mv_login_user` returns the hash and Laravel checks the typed password with `Hash::check()`; unknown emails are checked against a dummy hash so timing doesn't reveal which emails exist. Old hashes are upgraded automatically if the hashing settings get stronger.
 - **JWT**: on register/login Laravel issues an HS256 JWT (`firebase/php-jwt`, secret `JWT_SECRET`, 2 hours, or 7 days with "Keep me logged in") in an httpOnly, SameSite=Lax cookie `mv_token`. Middleware `AuthenticateWithJwt` verifies it on `/dashboard` and `/logout`.
 
 Run it:
 
 ```bash
-# 1. In .env set DB_CONNECTION=mysql, DB_* (see .env.example), and
-#    AUTH_AES_KEY / JWT_SECRET  (generate each with: openssl rand -hex 32)
+# 1. In .env set DB_CONNECTION=mysql, DB_* (see .env.example) and
+#    JWT_SECRET (generate with: openssl rand -hex 32)
 docker compose up -d          # MySQL on 127.0.0.1:3306 (first start ~30s)
 npm run build                 # CSS/JS for the new pages
 php artisan serve             # http://127.0.0.1:8000/register
 ```
 
 Useful: `docker compose logs -f mysql`, `mysql -h 127.0.0.1 -u metalink -p metalink`, `docker compose down` (keeps data) or `docker compose down -v` (wipes the database; the SQL script runs again on next start).
-
-**Security note.** AES-256 is reversible: anyone holding `AUTH_AES_KEY` can decrypt every password. The industry standard for passwords is a one-way hash (Argon2id or bcrypt). To switch: hash with `Hash::make()` in `AuthController::register`, store the hash in `password_enc`, and have `mv_login_user` return the stored hash so PHP checks it with `Hash::check()`. Only `MySqlUserDirectory` and the procedures change.
 
 ## Requirements
 
