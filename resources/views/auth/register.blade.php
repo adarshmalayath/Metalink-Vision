@@ -2,7 +2,7 @@
 
 @section('content')
 <section class="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-4 sm:px-8 lg:grid-cols-[1fr_minmax(0,480px)] lg:gap-16 lg:pt-10">
-    {{-- Left: headline + holographic orbit --}}
+    {{-- Left: headline + illustration --}}
     <div class="auth-rise">
         <p class="auth-eyebrow">// Free trial</p>
         <h1 class="mt-4 font-display text-4xl font-bold leading-[1.08] sm:text-5xl lg:text-6xl">
@@ -10,11 +10,8 @@
         </h1>
         <p class="mt-5 max-w-md text-lg text-white/65">Create your MetaLink Vision account to explore AI-powered CRM, sales intelligence and marketing automation in one connected system.</p>
 
-        <div class="auth-orbit mt-12 hidden lg:block" aria-hidden="true">
-            <div class="auth-orbit-ring r1"><span></span></div>
-            <div class="auth-orbit-ring r2"><span></span></div>
-            <div class="auth-orbit-ring r3"><span></span></div>
-            <div class="auth-orbit-core">MV</div>
+        <div class="mt-10 hidden max-w-[520px] lg:block">
+            @include('auth.partials.laptop-hero')
         </div>
     </div>
 

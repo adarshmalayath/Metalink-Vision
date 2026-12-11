@@ -106,16 +106,18 @@ html { scroll-behavior: smooth; }
 [data-strength="3"] .auth-meter-bar:nth-child(-n+3) { background: #7fdfe5; }
 [data-strength="4"] .auth-meter-bar { background: #2ac8d2; box-shadow: 0 0 10px rgba(42,200,210,.7); }
 
-/* Register: holographic orbit */
-.auth-orbit { position: relative; width: 300px; height: 300px; }
-.auth-orbit-ring { position: absolute; inset: 0; margin: auto; border-radius: 9999px; border: 1px solid rgba(42,200,210,.35); animation: auth-spin 14s linear infinite; }
-.auth-orbit-ring.r1 { width: 300px; height: 300px; border-style: dashed; }
-.auth-orbit-ring.r2 { width: 210px; height: 210px; animation-duration: 9s; animation-direction: reverse; border-color: rgba(42,200,210,.55); }
-.auth-orbit-ring.r3 { width: 128px; height: 128px; animation-duration: 6s; border-color: rgba(194,65,44,.5); }
-.auth-orbit-ring span { position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; margin-left: -5px; border-radius: 9999px; background: var(--color-accent); box-shadow: 0 0 16px 3px rgba(42,200,210,.8); }
-.auth-orbit-ring.r3 span { background: #e0603f; box-shadow: 0 0 16px 3px rgba(224,96,63,.8); }
-.auth-orbit-core { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 9999px; display: grid; place-content: center; font-family: var(--font-display); font-weight: 700; letter-spacing: .08em; background: radial-gradient(circle, #13a3b3, #063f46); box-shadow: 0 0 40px rgba(42,200,210,.6), inset 0 0 12px rgba(255,255,255,.25); }
-@keyframes auth-spin { to { transform: rotate(360deg); } }
+/* Register: person-with-laptop illustration */
+.auth-hero { width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 20px 40px rgba(0,0,0,.45)); }
+.auth-hero-float { animation: auth-float 6s ease-in-out infinite; }
+.auth-hero-float.delay-1 { animation-delay: -2s; }
+.auth-hero-float.delay-2 { animation-delay: -4s; }
+@keyframes auth-float { 50% { transform: translateY(-8px); } }
+.auth-hero-link { animation: auth-dash 1.6s linear infinite; }
+@keyframes auth-dash { to { stroke-dashoffset: -20; } }
+.auth-hero-logo { animation: auth-pulse 3s ease-in-out infinite; }
+.auth-hero-led { animation: auth-pulse 1.4s ease-in-out infinite; }
+.auth-hero-steam { animation: auth-steam 3s ease-in-out infinite; }
+@keyframes auth-steam { 0% { opacity: 0; transform: translateY(4px); } 50% { opacity: 1; } 100% { opacity: 0; transform: translateY(-6px); } }
 
 /* Login: pulsing halo */
 .auth-halo { position: relative; width: 84px; height: 84px; display: grid; place-content: center; border-radius: 9999px; background: radial-gradient(circle, rgba(42,200,210,.25), rgba(6,63,70,.6)); border: 1px solid rgba(42,200,210,.5); box-shadow: 0 0 40px rgba(42,200,210,.45); }
@@ -127,5 +129,5 @@ html { scroll-behavior: smooth; }
 @keyframes auth-rise { from { opacity: 0; transform: translateY(18px); } }
 
 @media (prefers-reduced-motion: reduce) {
-    .auth-orb, .auth-grid, .auth-gradient-text, .auth-chip-dot, .auth-orbit-ring, .auth-halo-ring, .auth-rise { animation: none !important; }
+    .auth-orb, .auth-grid, .auth-gradient-text, .auth-chip-dot, .auth-halo-ring, .auth-rise, .auth-hero-float, .auth-hero-link, .auth-hero-logo, .auth-hero-led, .auth-hero-steam { animation: none !important; }
 }
