@@ -4,7 +4,7 @@
 <section class="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-4 sm:px-8 lg:grid-cols-[1fr_minmax(0,480px)] lg:gap-16 lg:pt-10">
     {{-- Left: headline + illustration --}}
     <div class="auth-rise">
-        <p class="auth-eyebrow">// Free trial</p>
+        <p class="auth-eyebrow">Free trial</p>
         <h1 class="mt-4 font-display text-4xl font-bold leading-[1.08] sm:text-5xl lg:text-6xl">
             Start your <span class="auth-gradient-text">free trial</span>
         </h1>

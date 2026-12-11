@@ -8,7 +8,7 @@
 
     <div class="auth-rise flex flex-wrap items-end justify-between gap-6">
         <div>
-            <p class="auth-eyebrow">// Dashboard</p>
+            <p class="auth-eyebrow">Dashboard</p>
             <h1 class="mt-3 font-display text-4xl font-bold sm:text-5xl">Hello, <span class="auth-gradient-text">{{ $name }}</span></h1>
             <p class="mt-3 text-white/60">Your workspace is being prepared. Features will appear here soon.</p>
         </div>
