@@ -13,7 +13,7 @@
 
 @section('content')
     {{-- Hero --}}
-    <section class="mx-auto max-w-[1512px] px-6 pt-6 lg:px-20 lg:pt-8">
+    <section class="mx-auto max-w-[1512px] px-6 pt-12 lg:px-20 lg:pt-16">
         <div class="bg-brand-gradient relative grid gap-10 overflow-hidden rounded-[28px] px-6 py-10 text-white shadow-[0_24px_60px_rgba(0,56,63,0.16)] lg:grid-cols-[1.5fr_1fr] lg:items-center lg:px-16 lg:py-12">
             <div class="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-white/[0.07] lg:size-[460px]" aria-hidden="true"></div>
             <div class="pointer-events-none absolute -bottom-28 -left-16 size-60 rounded-full bg-white/[0.05]" aria-hidden="true"></div>
@@ -26,11 +26,11 @@
                     <a href="{{ route('webinars') }}" class="rounded-full border-[1.5px] border-white px-7 py-3.5 text-center text-[15px] font-semibold text-white transition-colors hover:bg-white hover:text-brand">Browse webinars</a>
                 </div>
             </div>
-            <dl class="relative grid grid-cols-3 gap-3 lg:grid-cols-1">
+            <dl class="relative grid grid-cols-1 gap-3">
                 @foreach ([[$upcomingCount, $upcomingCount === 1 ? 'Upcoming event' : 'Upcoming events'], [\Carbon\Carbon::parse($webinar['date'])->format('j M'), 'Next live webinar'], ['Free', 'Registration']] as [$value, $label])
-                    <div class="flex flex-col gap-1 rounded-2xl border border-white/15 bg-white/[0.08] px-4 py-4 transition duration-300 hover:border-accent/60 hover:bg-white/[0.12] lg:flex-row lg:items-center lg:gap-4 lg:px-6 lg:py-5">
-                        <dt class="order-2 text-xs opacity-80 lg:text-sm">{{ $label }}</dt>
-                        <dd class="order-1 font-display text-2xl font-bold lg:min-w-24 lg:text-[32px]">{{ $value }}</dd>
+                    <div class="flex items-center gap-4 rounded-2xl border border-white/15 bg-white/[0.08] px-5 py-4 transition duration-300 hover:border-accent/60 hover:bg-white/[0.12] lg:px-6 lg:py-5">
+                        <dt class="order-2 text-sm opacity-80">{{ $label }}</dt>
+                        <dd class="order-1 w-24 shrink-0 font-display text-2xl font-bold lg:w-32 lg:text-[32px]">{{ $value }}</dd>
                     </div>
                 @endforeach
             </dl>
@@ -38,7 +38,7 @@
     </section>
 
     {{-- List + sidebar --}}
-    <section id="event-list" class="mx-auto grid max-w-[1512px] scroll-mt-24 gap-10 px-6 pb-12 pt-10 lg:grid-cols-[1fr_380px] lg:gap-12 lg:px-20 lg:pb-14 lg:pt-12">
+    <section id="event-list" class="mx-auto grid max-w-[1512px] scroll-mt-24 gap-12 px-6 py-12 lg:grid-cols-[1fr_380px] lg:gap-12 lg:px-20 lg:py-16">
         <div class="flex min-w-0 flex-col gap-8">
             <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div class="inline-flex w-fit rounded-full bg-mint p-1" role="tablist" aria-label="Event time">
@@ -46,7 +46,7 @@
                         <a href="{{ route('events', array_filter(['when' => $key === 'past' ? 'past' : null, 'type' => $type])) }}#event-list" role="tab" aria-selected="{{ $when === $key ? 'true' : 'false' }}" class="rounded-full px-5 py-2 text-sm font-medium transition-colors {{ $when === $key ? 'bg-white font-semibold text-brand shadow-[0_2px_8px_rgba(11,43,43,0.08)]' : 'text-muted hover:text-ink' }}">{{ $label }}</a>
                     @endforeach
                 </div>
-                <div class="-mx-6 flex gap-2 overflow-x-auto px-6 pb-1 sm:mx-0 sm:overflow-visible sm:px-0 sm:pb-0">
+                <div class="flex flex-wrap gap-2">
                     <a href="{{ route('events', $query(['type' => null])) }}#event-list" class="{{ $chip(! $type) }}">All</a>
                     @foreach ($types as $key => $label)
                         <a href="{{ route('events', $query(['type' => $key])) }}#event-list" class="{{ $chip($type === $key) }}">{{ $label }}</a>
@@ -140,7 +140,7 @@
     </section>
 
     {{-- Contact --}}
-    <section class="mx-auto max-w-[1512px] px-6 pb-14 lg:px-20 lg:pb-16">
+    <section class="mx-auto max-w-[1512px] px-6 pb-12 lg:px-20 lg:pb-16">
         <div class="flex flex-col gap-6 rounded-[28px] bg-mint px-6 py-10 sm:flex-row sm:items-center sm:justify-between lg:px-14 lg:py-12">
             <div>
                 <h2 class="font-display text-2xl font-bold lg:text-[32px]">Questions about our events?</h2>

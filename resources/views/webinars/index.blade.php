@@ -12,7 +12,7 @@
 @section('content')
     {{-- Hero --}}
     <section class="bg-hero-glow">
-        <div class="mx-auto flex max-w-[1512px] flex-col items-center gap-5 px-6 pb-8 pt-10 text-center lg:px-20 lg:pb-10 lg:pt-14">
+        <div class="mx-auto flex max-w-[1512px] flex-col items-center gap-5 px-6 py-12 text-center lg:px-20 lg:py-16">
             <p class="{{ $eyebrow }}">MetaLink Vision Webinars</p>
             <h1 class="max-w-[900px] font-display text-[38px] font-bold leading-[1.08] lg:text-[64px]">Join our live webinar</h1>
             <p class="max-w-[640px] text-base leading-relaxed text-muted lg:text-lg">Discover how AI-powered CRM and Marketing Automation can transform the way your business grows.</p>
@@ -23,7 +23,7 @@
     </section>
 
     {{-- Live --}}
-    <section id="upcoming" class="mx-auto max-w-[1512px] scroll-mt-24 px-6 pb-12 pt-4 lg:px-20 lg:pb-16 lg:pt-6" aria-labelledby="upcoming-heading">
+    <section id="upcoming" class="mx-auto max-w-[1512px] scroll-mt-24 px-6 pb-12 lg:px-20 lg:pb-16" aria-labelledby="upcoming-heading">
         <p class="{{ $eyebrow }}">{{ $ended ? 'Past webinar' : 'Upcoming' }}</p>
         <h2 id="upcoming-heading" class="mt-2 {{ $h2 }}">Join us live</h2>
         <div class="mt-6">
