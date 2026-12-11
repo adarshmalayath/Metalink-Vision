@@ -9,8 +9,7 @@
     </div>
 
     <div class="mt-8 text-center auth-rise [animation-delay:80ms]">
-        <p class="auth-eyebrow">// Secure access</p>
-        <h1 class="mt-3 font-display text-4xl font-bold sm:text-5xl">Welcome <span class="auth-gradient-text">back</span></h1>
+        <h1 class="font-display text-4xl font-bold sm:text-5xl">Welcome <span class="auth-gradient-text">back</span></h1>
         <p class="mt-3 text-white/60">Log in to your MetaLink Vision account.</p>
     </div>
 
