@@ -44,3 +44,42 @@ document.querySelectorAll('[data-dropdown]').forEach((root) => {
         if (!root.contains(e.target)) setOpen(false);
     });
 });
+
+// Auth pages: show/hide password, strength meter, and a busy state on submit.
+document.querySelectorAll('[data-password-toggle]').forEach((btn) => {
+    const input = document.getElementById(btn.dataset.passwordToggle);
+    btn.addEventListener('click', () => {
+        const show = input.type === 'password';
+        input.type = show ? 'text' : 'password';
+        btn.setAttribute('aria-pressed', String(show));
+        btn.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+        btn.querySelector('.eye-open').classList.toggle('hidden', show);
+        btn.querySelector('.eye-closed').classList.toggle('hidden', !show);
+    });
+});
+
+const strengthInput = document.querySelector('[data-strength-input]');
+const strengthMeter = document.querySelector('[data-strength-meter]');
+if (strengthInput && strengthMeter) {
+    const label = strengthMeter.querySelector('[data-strength-label]');
+    const hint = label.textContent;
+    const words = ['', 'Weak', 'Fair', 'Good', 'Strong'];
+    strengthInput.addEventListener('input', () => {
+        const v = strengthInput.value;
+        let score = 0;
+        if (v.length >= 8) score++;
+        if (/[a-z]/.test(v) && /[A-Z]/.test(v)) score++;
+        if (/\d/.test(v)) score++;
+        if (/[^A-Za-z0-9]/.test(v) || v.length >= 14) score++;
+        if (!v) score = 0;
+        strengthMeter.dataset.strength = String(score);
+        label.textContent = score ? `${words[score]} password` : hint;
+    });
+}
+
+document.querySelectorAll('.auth-card form').forEach((form) => {
+    form.addEventListener('submit', () => {
+        const btn = form.querySelector('button[type="submit"]');
+        if (btn) { btn.disabled = true; btn.textContent = 'Please wait…'; }
+    });
+});
