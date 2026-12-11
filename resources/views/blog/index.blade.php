@@ -3,14 +3,14 @@
 @section('content')
     {{-- Header --}}
     <section class="bg-hero-glow">
-        <div class="mx-auto flex max-w-[1512px] flex-col items-center gap-12 px-6 py-12 text-center lg:gap-16 lg:px-20 lg:py-16">
+        <div class="mx-auto flex max-w-[1512px] flex-col items-center gap-12 px-6 pb-7 pt-12 text-center lg:gap-16 lg:px-20 lg:pb-8 lg:pt-16">
             <div class="flex flex-col items-center gap-4">
                 <p class="font-display text-[13px] font-medium tracking-wide text-accent-dark">METALINK VISION BLOG</p>
                 <h1 class="font-display text-[40px] font-bold leading-[1.05] lg:text-[68px]">Ideas for growing B2B teams</h1>
                 <p class="max-w-[640px] text-base leading-relaxed text-muted lg:text-lg">Practical playbooks on AI, sales and marketing for UK SMEs. Fresh every week from the MetaLink Vision team.</p>
             </div>
 
-            <div class="flex w-full flex-col items-center gap-6">
+            <div class="flex w-full flex-col items-center gap-8">
                 <form action="{{ route('blog.index') }}" method="get" class="flex h-14 w-full max-w-[560px] items-center gap-3 rounded-full border border-line bg-white focus-within:border-brand focus-within:ring-2 focus-within:ring-brand/30 py-2 pl-5 pr-2 lg:h-[60px]">
                     @if ($activeCategory)<input type="hidden" name="category" value="{{ $activeCategory }}">@endif
                     @include('partials.icon', ['name' => 'search', 'class' => 'size-5 shrink-0 text-muted'])
@@ -18,7 +18,7 @@
                     <button class="h-full rounded-full px-5 text-[15px] font-semibold text-white bg-cta hover:bg-cta-dark shadow-[0_6px_8px_rgba(194,65,44,0.25)] lg:px-6">Search</button>
                 </form>
 
-                <div class="-mx-6 flex w-[calc(100%+3rem)] gap-2.5 overflow-x-auto px-6 pb-1 lg:mx-0 lg:w-auto lg:flex-wrap lg:justify-center lg:overflow-visible lg:px-0">
+                <div class="-mx-6 flex w-[calc(100%+3rem)] gap-2.5 overflow-x-auto px-6 pb-1 lg:mx-0 lg:w-auto lg:flex-wrap lg:justify-center lg:overflow-visible lg:px-0 lg:pb-0">
                     <a href="{{ route('blog.index') }}" class="shrink-0 rounded-full px-[18px] py-2.5 text-sm font-medium {{ ! $activeCategory ? 'bg-brand-gradient text-white' : 'border border-line bg-white text-ink hover:border-brand' }}">All posts</a>
                     @foreach ($categories as $key => $label)
                         <a href="{{ route('blog.index', ['category' => $key]) }}" class="shrink-0 rounded-full px-[18px] py-2.5 text-sm font-medium {{ $activeCategory === $key ? 'bg-brand-gradient text-white' : 'border border-line bg-white text-ink hover:border-brand' }}">{{ $label }}</a>
