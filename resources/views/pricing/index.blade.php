@@ -13,7 +13,7 @@
 @section('content')
     {{-- Header --}}
     <section class="bg-hero-glow">
-        <div class="mx-auto flex max-w-[1512px] flex-col items-center gap-7 px-6 pb-12 pt-14 text-center lg:px-20 lg:pb-16 lg:pt-24">
+        <div class="mx-auto flex max-w-[1512px] flex-col items-center gap-7 px-6 py-12 text-center lg:px-20 lg:py-16">
             <div class="flex flex-col items-center gap-4">
                 <p class="font-display text-[13px] font-medium tracking-wide text-accent-dark">PRICING</p>
                 <h1 class="max-w-[820px] font-display text-[40px] font-bold leading-[1.05] lg:text-[64px]">Plans built for growing revenue teams</h1>
@@ -27,7 +27,7 @@
     </section>
 
     {{-- Plan cards --}}
-    <section class="mx-auto max-w-[1512px] px-6 pb-16 lg:px-20 lg:pb-24" aria-labelledby="plans-heading">
+    <section class="mx-auto max-w-[1512px] px-6 pb-12 lg:px-20 lg:pb-16" aria-labelledby="plans-heading">
         <h2 id="plans-heading" class="sr-only">Plans</h2>
         <div class="mx-auto grid max-w-[1200px] gap-6 lg:grid-cols-3 lg:items-stretch">
             @foreach ($plans as $i => $plan)
@@ -60,7 +60,7 @@
     </section>
 
     {{-- Comparison --}}
-    <section class="bg-mint/60 py-16 lg:py-24" aria-labelledby="compare-heading">
+    <section class="bg-mint/60 py-12 lg:py-16" aria-labelledby="compare-heading">
         <div class="mx-auto max-w-[1200px] px-6 lg:px-0">
             <div class="text-center">
                 <p class="font-display text-[13px] font-medium tracking-wide text-accent-dark">COMPARE PLANS</p>
@@ -99,7 +99,7 @@
     </section>
 
     {{-- FAQ: answers only restate what the live pricing page says --}}
-    <section class="mx-auto max-w-[860px] px-6 py-16 lg:py-24" aria-labelledby="faq-heading">
+    <section class="mx-auto max-w-[860px] px-6 py-12 lg:py-16" aria-labelledby="faq-heading">
         <h2 id="faq-heading" class="text-center font-display text-[30px] font-bold lg:text-[44px]">Pricing questions</h2>
         <div class="mt-10 divide-y divide-line rounded-[20px] border border-line">
             @foreach ([
@@ -121,7 +121,7 @@
     </section>
 
     {{-- Closing CTA --}}
-    <section class="mx-auto max-w-[1512px] px-6 pb-16 lg:px-20 lg:pb-24">
+    <section class="mx-auto max-w-[1512px] px-6 pb-12 lg:px-20 lg:pb-16">
         <div class="bg-brand-gradient flex flex-col items-start gap-6 rounded-[28px] px-6 py-10 text-white lg:flex-row lg:items-center lg:justify-between lg:px-16 lg:py-14">
             <div class="flex flex-col gap-3">
                 <h2 class="font-display text-[28px] font-bold lg:text-[40px]">Not sure which plan fits?</h2>

@@ -2,7 +2,14 @@
 @php($size = $size ?? 'card')
 <div class="relative overflow-hidden bg-gradient-to-br {{ $post['gradient'] }} {{ $class ?? '' }}">
     @if (! empty($post['image']))
-        <img src="{{ asset($post['image']) }}" alt="" loading="{{ $size === 'card' ? 'lazy' : 'eager' }}" class="absolute inset-0 size-full object-cover {{ $size === 'card' ? 'transition duration-500 group-hover:scale-105' : '' }}">
+        @if ($size === 'card')
+            <img src="{{ asset($post['image']) }}" alt="" loading="lazy" class="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-105">
+        @else
+            {{-- Scale the illustration so its artwork (the middle ~70% of the 16:9 image) fills the box at any size; only empty background is trimmed, and the image edges fade into the card gradient --}}
+            <div class="absolute inset-0 flex items-center justify-center [container-type:size]">
+                <img src="{{ asset($post['image']) }}" alt="" loading="eager" class="aspect-video w-[min(142.86cqw,242.4cqh)] max-w-none shrink-0 translate-x-[3.75%] [mask-composite:intersect] [mask-image:linear-gradient(to_bottom,transparent_0,#000_12%,#000_88%,transparent_100%),linear-gradient(to_right,transparent_0,#000_6%,#000_94%,transparent_100%)] [-webkit-mask-composite:source-in]">
+            </div>
+        @endif
     @else
     <div class="absolute -right-20 -top-20 size-60 rounded-full bg-white/10 {{ $size !== 'card' ? 'lg:size-[420px] lg:-top-28' : '' }}"></div>
     <div class="absolute -bottom-20 -left-11 size-40 rounded-full bg-white/[0.08] {{ $size !== 'card' ? 'lg:size-[300px]' : '' }}"></div>

@@ -15,7 +15,7 @@
                     <div class="flex flex-col gap-2.5">
                         <p class="font-display text-xs font-medium tracking-[0.08em] opacity-70">{{ $heading }}</p>
                         @foreach ($items as $item)
-                            <a href="{{ match ($item) { 'Blog' => route('blog.index'), 'About' => route('about'), default => '#' } }}" class="text-sm hover:underline">{{ $item }}</a>
+                            <a href="{{ match ($item) { 'Blog' => route('blog.index'), 'About' => route('about'), 'Events' => route('events'), default => '#' } }}" class="text-sm hover:underline">{{ $item }}</a>
                         @endforeach
                     </div>
                 @endforeach

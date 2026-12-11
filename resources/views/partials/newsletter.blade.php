@@ -1,4 +1,4 @@
-<section class="mx-auto max-w-[1512px] px-6 pb-16 lg:px-20 lg:pb-24">
+<section class="mx-auto max-w-[1512px] px-6 pb-12 lg:px-20 lg:pb-16">
     <div class="bg-brand-gradient flex flex-col gap-6 rounded-[28px] px-6 py-10 text-white lg:flex-row lg:items-center lg:gap-12 lg:px-16 lg:py-14">
         <div class="flex flex-1 flex-col gap-3">
             <h2 class="font-display text-[28px] font-bold lg:text-[40px]">Get the Growth Brief</h2>

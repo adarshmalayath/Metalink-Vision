@@ -8,7 +8,7 @@
 @section('content')
     {{-- Post header --}}
     <section class="bg-hero-glow">
-        <div class="mx-auto max-w-[1352px] px-6 pb-10 pt-8 lg:px-20 lg:pb-14 lg:pt-14"><div class="max-w-[980px]">
+        <div class="mx-auto max-w-[1352px] px-6 py-12 lg:px-20 lg:py-16"><div class="max-w-[980px]">
             <nav class="flex items-center gap-2 text-[13px] text-muted" aria-label="Breadcrumb">
                 <a href="{{ route('blog.index') }}" class="hover:text-brand">Blog</a>
                 <span>/</span>
@@ -91,7 +91,7 @@
 
     {{-- Related --}}
     <section class="bg-[#f6faf9]">
-        <div class="mx-auto flex max-w-[1512px] flex-col gap-8 px-6 py-16 lg:px-20 lg:py-20">
+        <div class="mx-auto flex max-w-[1512px] flex-col gap-8 px-6 py-12 lg:px-20 lg:py-16">
             <div class="flex items-end justify-between">
                 <div class="flex flex-col gap-2">
                     <p class="font-display text-[13px] font-medium tracking-wide text-accent-dark">KEEP READING</p>
@@ -107,7 +107,7 @@
         </div>
     </section>
 
-    <div class="pt-16 lg:pt-24">
+    <div class="pt-12 lg:pt-16">
         @include('partials.newsletter')
     </div>
 @endsection
