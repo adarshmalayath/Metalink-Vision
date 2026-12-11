@@ -12,6 +12,7 @@ class ExampleTest extends TestCase
 
         $this->get('/')->assertOk()->assertSee('Why Choose METALINK VISION?');
         $this->get('/pricing')->assertOk()->assertSee('Price on request');
+        $this->get('/about')->assertOk()->assertSee('Our Core Solutions');
     }
 
     public function test_blog_list_and_post_pages_load(): void
