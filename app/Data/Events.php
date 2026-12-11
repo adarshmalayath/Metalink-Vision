@@ -4,10 +4,16 @@ namespace App\Data;
 
 /**
  * The only MetaLink Vision event for now: the live webinar announced on LinkedIn (December 2026).
- * Copy is taken from the LinkedIn post and its registration page; nothing is invented.
+ * Copy is taken from the LinkedIn post and its registration page (the Reserve link, at the user's request); nothing is invented.
  */
 class Events
 {
+    public const TYPES = [
+        'in-person' => 'In person',
+        'online' => 'Online',
+        'webinar' => 'Webinars',
+    ];
+
     public const WEBINAR = [
         'title' => 'The Future of B2B Sales: AI-Powered CRM & Marketing Automation',
         'format' => 'Free live webinar',
@@ -23,8 +29,28 @@ class Events
             'How marketing automation drives better engagement.',
             'How to turn prospects into loyal customers.',
         ],
-        'register_url' => 'https://www.linkedin.com/posts/metalink-vision_livewebinar-aipoweredcrm-b2bsales-activity-7536091957530603521-LfBb',
+        'register_url' => 'https://crm.metalink.vision/forms/register/h7qjzz0rf1mqjvn8jtwzdm38szaygkxe',
     ];
+
+    /** Every event, in the shape the /events list uses. Only the live webinar for now. */
+    public static function all(): array
+    {
+        $w = self::WEBINAR;
+
+        return [[
+            'title' => $w['title'],
+            'type' => 'webinar',
+            'date' => $w['date'],
+            'time' => $w['time'],
+            'host' => 'Hosted by MetaLink Vision',
+            'intro' => $w['intro'],
+            'location' => 'Online · '.$w['format'],
+            'badge' => 'Limited seats',
+            'url' => $w['register_url'],
+            'icon' => 'monitor',
+            'gradient' => 'from-[#0e7f8c] to-[#063f46]',
+        ]];
+    }
 
     /** True once the webinar day has passed. */
     public static function webinarEnded(): bool
