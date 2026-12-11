@@ -27,8 +27,8 @@
     <section class="mx-auto max-w-[1512px] px-6 pb-16 lg:px-20 lg:pb-24">
         <div class="flex flex-col gap-6 rounded-[28px] bg-mint px-6 py-10 sm:flex-row sm:items-center sm:justify-between lg:px-14 lg:py-12">
             <div>
-                <h2 class="font-display text-2xl font-bold lg:text-[32px]">{{ $ended ? 'No upcoming events right now.' : 'More events coming soon.' }}</h2>
-                <p class="mt-2 text-[15px] text-muted">New events will be listed here. Questions in the meantime? Email <a href="mailto:info@metalink.vision" class="font-semibold text-brand hover:underline">info@metalink.vision</a>.</p>
+                <h2 class="font-display text-2xl font-bold lg:text-[32px]">No other events scheduled right now.</h2>
+                <p class="mt-2 text-[15px] text-muted">Questions? Email <a href="mailto:info@metalink.vision" class="font-semibold text-brand hover:underline">info@metalink.vision</a>.</p>
             </div>
             <a href="{{ route('webinars') }}" class="shrink-0 rounded-full border-[1.5px] border-brand px-7 py-3.5 text-center text-[15px] font-semibold text-brand transition-colors hover:bg-white">See webinars</a>
         </div>
