@@ -148,11 +148,9 @@
             <dl class="grid grid-cols-1 gap-x-6 gap-y-4 rounded-2xl bg-white/10 p-6 text-sm sm:grid-cols-2">
                 @foreach ([
                     'Company' => 'MetaLink Vision Limited',
-                    'Company Number' => '17330389',
                     'Email' => 'info@metalink.vision',
                     'Support' => 'support@metalink.vision',
                     'Location' => 'Norwich, United Kingdom',
-                    'ICO Registration' => 'ZC276671',
                 ] as $k => $v)
                     <div>
                         <dt class="text-xs font-semibold uppercase tracking-wide text-accent">{{ $k }}</dt>
