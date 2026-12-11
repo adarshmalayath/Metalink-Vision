@@ -10,7 +10,7 @@
         </h1>
         <p class="mt-4 max-w-md text-base text-white/65 lg:text-lg">Create your MetaLink Vision account to explore AI-powered CRM, sales intelligence and marketing automation in one connected system.</p>
 
-        <div class="auth-hero-wrap mt-6 hidden mx-auto max-w-[420px] lg:block lg:translate-x-7">
+        <div class="auth-hero-wrap mt-6 hidden max-w-[420px] lg:block">
             @include('auth.partials.laptop-hero')
         </div>
     </div>
