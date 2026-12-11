@@ -1,7 +1,7 @@
 @extends('layouts.auth', ['title' => 'Dashboard | MetaLink Vision'])
 
 @section('content')
-<section class="mx-auto max-w-5xl px-5 pb-20 pt-6 sm:px-8 lg:pt-12">
+<section class="mx-auto w-full max-w-5xl px-5 pb-10 pt-2 sm:px-8 lg:pb-6">
     @if (session('welcome'))
         <p class="auth-rise mb-6 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-4 py-2 text-sm text-accent"><span class="auth-chip-dot"></span>{{ session('welcome') }}</p>
     @endif
