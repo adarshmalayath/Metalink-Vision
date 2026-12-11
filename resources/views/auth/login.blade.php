@@ -26,7 +26,7 @@
 
                 <label class="flex cursor-pointer items-center gap-3 text-sm text-white/70">
                     <input type="checkbox" name="remember" value="1" class="auth-check" @checked(old('remember'))>
-                    Keep me logged in for 7 days
+                    Keep me logged in for 30 days
                 </label>
 
                 <button type="submit" class="auth-btn w-full">Log in</button>

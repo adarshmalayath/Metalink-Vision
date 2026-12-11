@@ -9,7 +9,7 @@ return [
     'jwt_secret' => env('JWT_SECRET'),
     'jwt_issuer' => env('APP_URL', 'http://localhost'),
     'jwt_ttl_minutes' => (int) env('JWT_TTL_MINUTES', 120),
-    'jwt_remember_minutes' => (int) env('JWT_REMEMBER_MINUTES', 60 * 24 * 7),
+    'jwt_remember_minutes' => (int) env('JWT_REMEMBER_MINUTES', 60 * 24 * 30),
 
     // httpOnly cookie that carries the JWT.
     'cookie' => 'mv_token',
