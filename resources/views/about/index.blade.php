@@ -17,7 +17,7 @@
 @section('content')
     {{-- Hero --}}
     <section class="bg-hero-glow">
-        <div class="mx-auto grid max-w-[1512px] items-center gap-12 px-6 pb-16 pt-14 lg:grid-cols-[1.15fr_1fr] lg:gap-16 lg:px-20 lg:pb-24 lg:pt-20">
+        <div class="mx-auto grid max-w-[1512px] items-center gap-12 px-6 py-12 lg:grid-cols-[1.15fr_1fr] lg:gap-16 lg:px-20 lg:py-16">
             <div class="flex flex-col items-start gap-6">
                 <p class="{{ $eyebrow }}">About MetaLink Vision</p>
                 <h1 class="font-display text-[36px] font-bold leading-[1.08] lg:text-[56px]">Transforming Sales, Marketing, and Customer Growth with AI</h1>
@@ -36,13 +36,13 @@
     </section>
 
     {{-- Story --}}
-    <section class="mx-auto max-w-[1100px] px-6 py-16 text-center lg:py-24" aria-labelledby="story-heading">
+    <section class="mx-auto max-w-[1100px] px-6 pb-12 text-center lg:pb-16" aria-labelledby="story-heading">
         <h2 id="story-heading" class="{{ $eyebrow }}">Our story</h2>
         <p class="mx-auto mt-5 max-w-[860px] font-display text-xl leading-relaxed text-ink lg:text-2xl">In today's competitive digital landscape, businesses often lose valuable leads due to delayed follow-ups, disconnected systems, and ineffective marketing processes. MetaLink Vision solves these challenges by bringing CRM, Marketing Automation, AI Sales Intelligence, SEO Analytics, LinkedIn Automation, Social Media Marketing, and Business Reporting into one integrated platform.</p>
     </section>
 
     {{-- Why businesses choose --}}
-    <section class="bg-mint/60 py-16 lg:py-24" aria-labelledby="why-heading">
+    <section class="bg-mint/60 py-12 lg:py-16" aria-labelledby="why-heading">
         <div class="mx-auto grid max-w-[1512px] gap-10 px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-20">
             <div>
                 <h2 id="why-heading" class="{{ $h2 }}">Why Businesses Choose MetaLink Vision</h2>
@@ -116,7 +116,7 @@
     </section>
 
     {{-- CTA --}}
-    <section class="mx-auto max-w-[1512px] px-6 pb-16 lg:px-20 lg:pb-24" aria-labelledby="cta-heading">
+    <section class="mx-auto max-w-[1512px] px-6 pb-12 lg:px-20 lg:pb-16" aria-labelledby="cta-heading">
         <div class="bg-brand-gradient grid gap-10 rounded-[28px] px-6 py-10 text-white lg:grid-cols-[1.2fr_1fr] lg:items-center lg:px-16 lg:py-14">
             <div>
                 <p class="font-display text-[13px] font-medium uppercase tracking-wide text-accent">Smarter CRM. Clearer Vision.</p>

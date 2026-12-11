@@ -15,7 +15,7 @@
 @section('content')
     {{-- Hero --}}
     <section class="bg-hero-glow">
-        <div class="mx-auto grid max-w-[1512px] items-center gap-12 px-6 pb-16 pt-14 lg:grid-cols-[1.05fr_1fr] lg:gap-16 lg:px-20 lg:pb-24 lg:pt-20">
+        <div class="mx-auto grid max-w-[1512px] items-center gap-12 px-6 py-12 lg:grid-cols-[1.05fr_1fr] lg:gap-16 lg:px-20 lg:py-16">
             <div class="flex flex-col items-start gap-6">
                 <p class="{{ $eyebrow }}">Smarter CRM. Clearer Vision.</p>
                 <h1 class="font-display text-[36px] font-bold leading-[1.08] lg:text-[56px]">AI-Powered CRM, Sales &amp; Marketing Automation Platform for Revenue Growth</h1>
@@ -36,7 +36,7 @@
     </section>
 
     {{-- Trusted growth platform --}}
-    <section class="mx-auto max-w-[1100px] px-6 py-16 text-center lg:py-24" aria-labelledby="trusted-heading">
+    <section class="mx-auto max-w-[1100px] px-6 pb-12 text-center lg:pb-16" aria-labelledby="trusted-heading">
         <p class="{{ $eyebrow }}">Trusted Growth Platform</p>
         <h2 id="trusted-heading" class="mt-3 {{ $h2 }}">Powering Smarter Growth with AI-Driven Automation</h2>
         <div class="mx-auto mt-6 max-w-[860px] space-y-4 text-base leading-relaxed text-muted lg:text-[17px]">
@@ -51,7 +51,7 @@
     </section>
 
     {{-- Why choose --}}
-    <section class="bg-mint/60 py-16 lg:py-24" aria-labelledby="why-heading">
+    <section class="bg-mint/60 py-12 lg:py-16" aria-labelledby="why-heading">
         <div class="mx-auto max-w-[1512px] px-6 lg:px-20">
             <h2 id="why-heading" class="text-center {{ $h2 }}">Why Choose METALINK VISION?</h2>
             <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
@@ -114,7 +114,7 @@
     </section>
 
     {{-- Results --}}
-    <section class="bg-mint/60 py-16 lg:py-24" aria-labelledby="results-heading">
+    <section class="bg-mint/60 py-12 lg:py-16" aria-labelledby="results-heading">
         <div class="mx-auto max-w-[1512px] px-6 lg:px-20">
             <div class="mx-auto max-w-[760px] text-center">
                 <h2 id="results-heading" class="{{ $h2 }}">Results That Drive Business Growth</h2>
