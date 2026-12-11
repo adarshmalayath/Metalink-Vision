@@ -14,7 +14,7 @@
                 'Explore' => [
                     ['label' => 'Solutions', 'desc' => 'Marketing problems we solve for growth teams', 'href' => '#', 'icon' => 'lightbulb'],
                     ['label' => 'Platform Overview', 'desc' => 'CRM, marketing, and sales intelligence together', 'href' => '#', 'icon' => 'grid'],
-                    ['label' => 'About MetaLink Vision', 'desc' => 'Mission, story, and why teams choose us', 'href' => '#', 'icon' => 'info'],
+                    ['label' => 'About MetaLink Vision', 'desc' => 'Mission, story, and why teams choose us', 'href' => route('about'), 'icon' => 'info'],
                 ],
             ],
             'aside' => [
@@ -52,7 +52,7 @@
     unset($menu);
 
     // Top-level order: a string is a plain link, an array key refers to a dropdown above.
-    $nav = [['Home', route('home'), request()->routeIs('home')], 'features', 'resources', ['Pricing', route('pricing'), request()->routeIs('pricing')], ['About', '#']];
+    $nav = [['Home', route('home'), request()->routeIs('home')], 'features', 'resources', ['Pricing', route('pricing'), request()->routeIs('pricing')], ['About', route('about'), request()->routeIs('about')]];
 @endphp
 <header class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
     <div class="relative mx-auto flex h-[72px] max-w-[1512px] items-center justify-between px-6 lg:h-[84px] lg:px-20">
